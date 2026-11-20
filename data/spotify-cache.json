@@ -3433,5 +3433,39 @@
       "Tyler Ballgame"
     ],
     "confidence": 1
+  },
+  "a2272fd9-kristjan-gluck-lootusetu-muusika": {
+    "id": "6v64ncrPzFYJp7YgESS72r",
+    "name": "Lootusetu muusik",
+    "artists": [
+      "Kristjan Glück"
+    ],
+    "confidence": 0.962
+  },
+  "a2272fd9-future-ft-drake-ya-hit": {
+    "id": "76jR5C9oKb1DJR3rab6dGV",
+    "name": "Ya Hit (feat. Drake, Travis Scott & Loe Shimmy)",
+    "artists": [
+      "Future",
+      "Drake",
+      "Travis Scott",
+      "Loe Shimmy"
+    ],
+    "confidence": 0.98
+  },
+  "a2272fd9-synghus-pouapaike": {
+    "id": null,
+    "confidence": 0.025,
+    "bestGuess": "The Tuberkuloited — Põhjamaa neid",
+    "bestGuessId": "6HGl0dtGhV5FjcswbAS1Rd"
+  },
+  "a2272fd9-polyswitch-hold-on": {
+    "id": "4NBySFZAH54FFvhgzlwpRW",
+    "name": "Hold On",
+    "artists": [
+      "Polyswitch",
+      "Steve Spacek"
+    ],
+    "confidence": 1
   }
 }

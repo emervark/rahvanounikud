@@ -1,11 +1,11 @@
 # Ülevaatamist vajavad lood
 
-Koostatud failist `data/episodes.json` (102 saadet, 420 lugu). Kindluse lävi on 0.72; alla 0.85 loeme kahtlaseks.
+Koostatud failist `data/episodes.json` (103 saadet, 424 lugu). Kindluse lävi on 0.72; alla 0.85 loeme kahtlaseks.
 
 | Korv | Lugusid |
 |---|---|
-| Kahtlane link üleval | 5 |
-| Pakkumine olemas, link puudub | 8 |
+| Kahtlane link üleval | 6 |
+| Pakkumine olemas, link puudub | 10 |
 | Kumbki link puudub | 0 |
 | YouTube veel otsimata | 0 |
 
@@ -30,6 +30,12 @@ mõttetuks.
 - **YouTube 0,79** → Bade (feat. Jimmy Somerville) -
   https://www.youtube.com/watch?v=eaX4ygPurwE
 - Otsi ise: [YouTube](https://www.youtube.com/results?search_query=Sally%20Herbert%2C%20Jimmy%20Sommerville%20Bade) · [Spotify](https://open.spotify.com/search/Sally%20Herbert%2C%20Jimmy%20Sommerville%20Bade)
+
+### Polyswitch, Steve Spacek — Hold On
+`a2272fd9-polyswitch-hold-on` · saade 103 · 2026-11-20
+- **YouTube 0,81** → Hold On feat. Steve Spacek
+  https://www.youtube.com/watch?v=EO0uJc3aGlc
+- Otsi ise: [YouTube](https://www.youtube.com/results?search_query=Polyswitch%2C%20Steve%20Spacek%20Hold%20On) · [Spotify](https://open.spotify.com/search/Polyswitch%2C%20Steve%20Spacek%20Hold%20On)
 
 ### karjakoer, trapm — MASHA JA KARU
 `9a3d8942-karjakoer-masha-ja-karu` · saade 99 · 2026-10-19
@@ -66,6 +72,12 @@ osa on täiesti mööda, osa on õige lugu vales versioonis.
 - **0,01** Kergo Klubi — Kergo Klubi räpp — saade 5 · 2024-04-05
   - pakub: Yung Lord — Yung Lord – ДЕВОЧКА ЛАМБО (Prod. Call Me G) → https://www.youtube.com/watch?v=OMDz9uYw96w
   - `bf14f06b-kergo-klubi-kergo-klubi-rapp` · [otsi](https://www.youtube.com/results?search_query=Kergo%20Klubi%20Kergo%20Klubi%20r%C3%A4pp)
+- **0,00** Kristjan Glück — Lootusetu muusika — saade 103 · 2026-11-20
+  - pakub: —
+  - `a2272fd9-kristjan-gluck-lootusetu-muusika` · [otsi](https://www.youtube.com/results?search_query=Kristjan%20Gl%C3%BCck%20Lootusetu%20muusika)
+- **0,00** Synghus — Põuapäike — saade 103 · 2026-11-20
+  - pakub: —
+  - `a2272fd9-synghus-pouapaike` · [otsi](https://www.youtube.com/results?search_query=Synghus%20P%C3%B5uap%C3%A4ike)
 - **0,00** elisabeth tiffany — Äftejas — saade 100 · 2026-10-30
   - pakub: —
   - `13527f3d-elisabeth-tiffany-aftejas` · [otsi](https://www.youtube.com/results?search_query=elisabeth%20tiffany%20%C3%84ftejas)

@@ -1,5 +1,57 @@
 [
   {
+    "guid": "a2272fd9-fecb-4140-ae15-7ca5ee13830c",
+    "title": "Music Estonia uus juht Tõnn Kuuli värskest ametist: see meenutab mulle GTA-d, iga päev avaneb kaardil uus osa",
+    "publishedAt": "2026-11-20T11:58:23.000Z",
+    "chooser": "Raul Saaremets",
+    "guests": [
+      "Music Estonia uus tegevjuht Tõnn Kuuli"
+    ],
+    "songs": [
+      {
+        "artists": [
+          "Kristjan Glück"
+        ],
+        "artistsRaw": "Kristjan Glück",
+        "title": "Lootusetu muusika",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Future ft Drake",
+          "Travis Scott",
+          "Loe Shimmy"
+        ],
+        "artistsRaw": "Future ft Drake, Travis Scott, Loe Shimmy",
+        "title": "Ya Hit",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Synghus"
+        ],
+        "artistsRaw": "Synghus",
+        "title": "Põuapäike",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Polyswitch",
+          "Steve Spacek"
+        ],
+        "artistsRaw": "Polyswitch, Steve Spacek",
+        "title": "Hold On",
+        "chooser": null,
+        "note": null
+      }
+    ],
+    "unparsedLines": [],
+    "status": "ok"
+  },
+  {
     "guid": "5dce2514-6075-4245-94d1-88a5127f1544",
     "title": "Lapsest peale nii võru kui eesti keelt rääkinud Kaisa Kuslapuu: „mul on jutustajana neis kahes keeles erinev hääl“",
     "publishedAt": "2026-11-13T12:20:13.000Z",

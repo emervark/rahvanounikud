@@ -55,7 +55,7 @@
     "confidence": 1
   },
   "_kvoot": {
-    "date": "2026-11-13",
+    "date": "2026-11-20",
     "searches": 4
   },
   "c319ff35-liisi-koikson-endaga-vii": {
@@ -1643,5 +1643,27 @@
     "confidence": 0.45,
     "bestGuess": "Release — Tell Me Why",
     "bestGuessId": "IoOiz_03FpQ"
+  },
+  "a2272fd9-kristjan-gluck-lootusetu-muusika": {
+    "id": null,
+    "confidence": 0,
+    "bestGuess": null,
+    "bestGuessId": null
+  },
+  "a2272fd9-future-ft-drake-ya-hit": {
+    "id": "Sh4pJYJOT7M",
+    "title": "Ya Hit",
+    "confidence": 1
+  },
+  "a2272fd9-synghus-pouapaike": {
+    "id": null,
+    "confidence": 0,
+    "bestGuess": null,
+    "bestGuessId": null
+  },
+  "a2272fd9-polyswitch-hold-on": {
+    "id": "EO0uJc3aGlc",
+    "title": "Hold On feat. Steve Spacek",
+    "confidence": 0.805
   }
 }
