@@ -1,6 +1,6 @@
 # Ülevaatamist vajavad lood
 
-Koostatud failist `data/episodes.json` (103 saadet, 424 lugu). Kindluse lävi on 0.72; alla 0.85 loeme kahtlaseks.
+Koostatud failist `data/episodes.json` (104 saadet, 428 lugu). Kindluse lävi on 0.72; alla 0.85 loeme kahtlaseks.
 
 | Korv | Lugusid |
 |---|---|

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-20T13:24:18.096Z",
+  "generatedAt": "2026-11-27T15:24:31.065Z",
   "podcast": {
     "id": "33d58660-ca9f-4b57-bb79-27629e949861",
     "title": "Muusikanõunikud",
@@ -16,13 +16,115 @@
     "coverImageUrl": "https://images.delfi.ee/media-api-image-cropper/v1/da675a0b-9072-4b0b-a8d6-a67637e3d05e.jpg?r=1:1"
   },
   "stats": {
-    "episodes": 103,
-    "songs": 424,
-    "withSpotify": 386,
-    "withYoutube": 406,
+    "episodes": 104,
+    "songs": 428,
+    "withSpotify": 390,
+    "withYoutube": 410,
     "withCriticScore": 4
   },
   "episodes": [
+    {
+      "guid": "78989796-f8ce-403b-9ee1-835545946303",
+      "title": "Räppar ja poppar Säm: Uue plaadiga pingutasin märksa rohkem kui eelmistega",
+      "publishedAt": "2026-11-27T14:15:47.000Z",
+      "duration": "01:14:57",
+      "durationSeconds": 4497,
+      "description": "„Muusikanõunikes” on sel nädalal külaliskriitikuks pop- ja räppartist Säm.\nSämil ilmus novembri alguses kolmas kauamängiv „Paar pilve taevas”. Plaat, mille igale loole on valmistatud ka video ning ka esimene Sämi album, mille ta tegi otsast lõpuni stuudios, kasutamata ühtki internetist leitud biiti.\n„Pingutasin selle plaadiga märksa rohkem kui kahe eelneva plaadiga,” tunnistab Säm nõunikele. „Ma tegin küll eelmiste plaatide puhul tollel hetkel parimad otsused oma teadmiste pealt, aga nüüd tõesti tunnen, et andsin endast rohkem.”\nSaate juht Saaremets uurib Sämilt ka, mida uue albumi pealkiri „Paar pilve taevas” tähendab.\n„Need [pilved] sümboliseerivad seda, mida ma albumiga üleüldse edasi anda tahtsin: inimesed ja ka mina kipuvad enda jaoks olukordi kirjeldama või tõlgendama hullemaks, kui need tegelikult on.”\n\nSaatejuhi Raul Saaremetsa valikul hinnati järgmisi lugusid:\n• Tommy Cash „XXXL”\n• Justice feat. Michael McDonald „Starting From Zero”\n• Robert Linna „Kotka John”\n• Playboi Carti „Ahh Yea”\nMilline lugu võitis? Kuula podcast’ist!\n„Muusikanõunikud” läheb eetrisse koostöös Muusikalinn Tallinna, Converse Eesti ja Tepsliga.\nJälgi „Muusikanõunikke” Instagramis: @muusikan6unikud",
+      "audioUrl": "https://api.delfi.ee/media-api-podcast-worker/v1/media/78989796-f8ce-403b-9ee1-835545946303/file/62002ce5-9fa7-4d42-b06d-d933ee7a2113.mp3",
+      "coverImageUrl": "https://images.delfi.ee/media-api-image-cropper/v1/da675a0b-9072-4b0b-a8d6-a67637e3d05e.jpg?r=1:1",
+      "delfiUrl": "https://tasku.delfi.ee/podcast/33d58660-ca9f-4b57-bb79-27629e949861/78989796-f8ce-403b-9ee1-835545946303",
+      "spotifyEpisodeId": "58bJq3tTwtSJBs1wewJ8LO",
+      "chooser": null,
+      "guests": [],
+      "source": "automaatne",
+      "songs": [
+        {
+          "artists": [
+            "Tommy Cash"
+          ],
+          "artistsRaw": "Tommy Cash",
+          "title": "XXXL",
+          "chooser": null,
+          "note": null,
+          "id": "78989796-tommy-cash-xxxl",
+          "spotifyId": "6m5TnN3gzyhp5t1tvq3Wge",
+          "youtubeId": "M8UnBAg3KdU",
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/Tommy%20Cash%20XXXL",
+            "youtube": "https://www.youtube.com/results?search_query=Tommy%20Cash%20XXXL",
+            "bandcamp": "https://bandcamp.com/search?q=Tommy%20Cash%20XXXL"
+          }
+        },
+        {
+          "artists": [
+            "Justice",
+            "Michael McDonald"
+          ],
+          "artistsRaw": "Justice feat. Michael McDonald",
+          "title": "Starting From Zero",
+          "chooser": null,
+          "note": null,
+          "id": "78989796-justice-starting-from-zero",
+          "spotifyId": "171rxWDjFvjPeFjSHF4WS5",
+          "youtubeId": "BGJZlAVVbyc",
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/Justice%20Michael%20McDonald%20Starting%20From%20Zero",
+            "youtube": "https://www.youtube.com/results?search_query=Justice%20Michael%20McDonald%20Starting%20From%20Zero",
+            "bandcamp": "https://bandcamp.com/search?q=Justice%20Michael%20McDonald%20Starting%20From%20Zero"
+          }
+        },
+        {
+          "artists": [
+            "Robert Linna"
+          ],
+          "artistsRaw": "Robert Linna",
+          "title": "Kotka John",
+          "chooser": null,
+          "note": null,
+          "id": "78989796-robert-linna-kotka-john",
+          "spotifyId": "6w0EklSb3OtMA37FMzLdip",
+          "youtubeId": "1bZ86Cb5l8w",
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/Robert%20Linna%20Kotka%20John",
+            "youtube": "https://www.youtube.com/results?search_query=Robert%20Linna%20Kotka%20John",
+            "bandcamp": "https://bandcamp.com/search?q=Robert%20Linna%20Kotka%20John"
+          }
+        },
+        {
+          "artists": [
+            "Playboi Carti"
+          ],
+          "artistsRaw": "Playboi Carti",
+          "title": "Ahh Yea",
+          "chooser": null,
+          "note": null,
+          "id": "78989796-playboi-carti-ahh-yea",
+          "spotifyId": "5tLZfwzwK8KxoBsNwbNFDI",
+          "youtubeId": "Qo5pfk9DJqw",
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/Playboi%20Carti%20Ahh%20Yea",
+            "youtube": "https://www.youtube.com/results?search_query=Playboi%20Carti%20Ahh%20Yea",
+            "bandcamp": "https://bandcamp.com/search?q=Playboi%20Carti%20Ahh%20Yea"
+          }
+        }
+      ]
+    },
     {
       "guid": "a2272fd9-fecb-4140-ae15-7ca5ee13830c",
       "title": "Music Estonia uus juht Tõnn Kuuli värskest ametist: see meenutab mulle GTA-d, iga päev avaneb kaardil uus osa",
@@ -33,7 +135,7 @@
       "audioUrl": "https://api.delfi.ee/media-api-podcast-worker/v1/media/a2272fd9-fecb-4140-ae15-7ca5ee13830c/file/ede800b7-e229-411a-a995-f2066838903f.mp3",
       "coverImageUrl": "https://images.delfi.ee/media-api-image-cropper/v1/da675a0b-9072-4b0b-a8d6-a67637e3d05e.jpg?r=1:1",
       "delfiUrl": "https://tasku.delfi.ee/podcast/33d58660-ca9f-4b57-bb79-27629e949861/a2272fd9-fecb-4140-ae15-7ca5ee13830c",
-      "spotifyEpisodeId": null,
+      "spotifyEpisodeId": "6pF1MwAZTFk4iv7ElMWzn0",
       "chooser": "Raul Saaremets",
       "guests": [
         "Music Estonia uus tegevjuht Tõnn Kuuli"

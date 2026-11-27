@@ -4,7 +4,7 @@
     <atom:link href="https://api.delfi.ee/media-api-podcast-worker/v1/rss-feed/33d58660-ca9f-4b57-bb79-27629e949861.rss" rel="self" type="application/rss+xml"/>
     <title>Muusikanõunikud</title>
     <pubDate>Tue, 05 Mar 2024 09:17:28 GMT</pubDate>
-    <lastBuildDate>Fri, 20 Nov 2026 13:23:33 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 14:53:06 GMT</lastBuildDate>
     <ttl>60</ttl>
     <language>et</language>
     <copyright>All rights reserved</copyright>
@@ -22,6 +22,43 @@
       <url>https://images.delfi.ee/media-api-image-cropper/v1/da675a0b-9072-4b0b-a8d6-a67637e3d05e.jpg?r=1:1</url>
     </image>
     <itunes:category text="Society &amp; Culture"/>
+    <item>
+      <guid isPermaLink="false">78989796-f8ce-403b-9ee1-835545946303</guid>
+      <title>Räppar ja poppar Säm: Uue plaadiga pingutasin märksa rohkem kui eelmistega</title>
+      <pubDate>Fri, 27 Nov 2026 14:15:47 GMT</pubDate>
+      <itunes:duration>01:14:57</itunes:duration>
+      <itunes:author>Delfi Meedia</itunes:author>
+      <itunes:summary>„Muusikanõunikes” on sel nädalal külaliskriitikuks pop- ja räppartist Säm.
+
+Sämil ilmus novembri alguses kolmas kauamängiv „Paar pilve taevas”. Plaat, mille igale loole on valmistatud ka video ning ka esimene Sämi album, mille ta tegi otsast lõpuni stuudios, kasutamata ühtki internetist leitud biiti.
+
+„Pingutasin selle plaadiga märksa rohkem kui kahe eelneva plaadiga,” tunnistab Säm nõunikele. „Ma tegin küll eelmiste plaatide puhul tollel hetkel parimad otsused oma teadmiste pealt, aga nüüd tõesti tunnen, et andsin endast rohkem.”
+
+Saate juht Saaremets uurib Sämilt ka, mida uue albumi pealkiri „Paar pilve taevas” tähendab.
+
+„Need [pilved] sümboliseerivad seda, mida ma albumiga üleüldse edasi anda tahtsin: inimesed ja ka mina kipuvad enda jaoks olukordi kirjeldama või tõlgendama hullemaks, kui need tegelikult on.”
+
+
+Saatejuhi Raul Saaremetsa valikul hinnati järgmisi lugusid:
+
+• Tommy Cash „XXXL”
+
+• Justice feat. Michael McDonald „Starting From Zero”
+
+• Robert Linna „Kotka John”
+
+• Playboi Carti „Ahh Yea”
+
+Milline lugu võitis? Kuula podcast’ist!
+
+„Muusikanõunikud” läheb eetrisse koostöös Muusikalinn Tallinna, Converse Eesti ja Tepsliga.
+
+Jälgi „Muusikanõunikke” Instagramis: @muusikan6unikud</itunes:summary>
+      <itunes:subtitle>„Muusikanõunikes” on sel nädalal...</itunes:subtitle>
+      <description>&lt;p&gt;„Muusikanõunikes” on sel nädalal külaliskriitikuks pop- ja räppartist Säm.&lt;/p&gt;&lt;p&gt;Sämil ilmus novembri alguses kolmas kauamängiv „Paar pilve taevas”. Plaat, mille igale loole on valmistatud ka video ning ka esimene Sämi album, mille ta tegi otsast lõpuni stuudios, kasutamata ühtki internetist leitud biiti.&lt;/p&gt;&lt;p&gt;„Pingutasin selle plaadiga märksa rohkem kui kahe eelneva plaadiga,” tunnistab Säm nõunikele. „Ma tegin küll eelmiste plaatide puhul tollel hetkel parimad otsused oma teadmiste pealt, aga nüüd tõesti tunnen, et andsin endast rohkem.”&lt;/p&gt;&lt;p&gt;Saate juht Saaremets uurib Sämilt ka, mida uue albumi pealkiri „Paar pilve taevas” tähendab.&lt;/p&gt;&lt;p&gt;„Need [pilved] sümboliseerivad seda, mida ma albumiga üleüldse edasi anda tahtsin: inimesed ja ka mina kipuvad enda jaoks olukordi kirjeldama või tõlgendama hullemaks, kui need tegelikult on.”&lt;/p&gt;&lt;p&gt;&lt;br /&gt;Saatejuhi Raul Saaremetsa valikul hinnati järgmisi lugusid:&lt;/p&gt;&lt;p&gt;• Tommy Cash „XXXL”&lt;/p&gt;&lt;p&gt;• Justice feat. Michael McDonald „Starting From Zero”&lt;/p&gt;&lt;p&gt;• Robert Linna „Kotka John”&lt;/p&gt;&lt;p&gt;• Playboi Carti „Ahh Yea”&lt;/p&gt;&lt;p&gt;Milline lugu võitis? Kuula podcast’ist!&lt;/p&gt;&lt;p&gt;„Muusikanõunikud” läheb eetrisse koostöös Muusikalinn Tallinna, Converse Eesti ja Tepsliga.&lt;/p&gt;&lt;p&gt;Jälgi „Muusikanõunikke” Instagramis: @muusikan6unikud&lt;/p&gt;</description>
+      <enclosure url="https://api.delfi.ee/media-api-podcast-worker/v1/media/78989796-f8ce-403b-9ee1-835545946303/file/62002ce5-9fa7-4d42-b06d-d933ee7a2113.mp3" type="audio/mpeg" length="107928795"/>
+      <itunes:image href="https://images.delfi.ee/media-api-image-cropper/v1/da675a0b-9072-4b0b-a8d6-a67637e3d05e.jpg?r=1:1"/>
+    </item>
     <item>
       <guid isPermaLink="false">a2272fd9-fecb-4140-ae15-7ca5ee13830c</guid>
       <title>Music Estonia uus juht Tõnn Kuuli värskest ametist: see meenutab mulle GTA-d, iga päev avaneb kaardil uus osa</title>

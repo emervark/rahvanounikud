@@ -1,5 +1,53 @@
 [
   {
+    "guid": "78989796-f8ce-403b-9ee1-835545946303",
+    "title": "Räppar ja poppar Säm: Uue plaadiga pingutasin märksa rohkem kui eelmistega",
+    "publishedAt": "2026-11-27T14:15:47.000Z",
+    "chooser": null,
+    "guests": [],
+    "songs": [
+      {
+        "artists": [
+          "Tommy Cash"
+        ],
+        "artistsRaw": "Tommy Cash",
+        "title": "XXXL",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Justice",
+          "Michael McDonald"
+        ],
+        "artistsRaw": "Justice feat. Michael McDonald",
+        "title": "Starting From Zero",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Robert Linna"
+        ],
+        "artistsRaw": "Robert Linna",
+        "title": "Kotka John",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Playboi Carti"
+        ],
+        "artistsRaw": "Playboi Carti",
+        "title": "Ahh Yea",
+        "chooser": null,
+        "note": null
+      }
+    ],
+    "unparsedLines": [],
+    "status": "ok"
+  },
+  {
     "guid": "a2272fd9-fecb-4140-ae15-7ca5ee13830c",
     "title": "Music Estonia uus juht Tõnn Kuuli värskest ametist: see meenutab mulle GTA-d, iga päev avaneb kaardil uus osa",
     "publishedAt": "2026-11-20T11:58:23.000Z",

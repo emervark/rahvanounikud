@@ -1,7 +1,7 @@
 # Parsimise raport
 
-Saateid: **103** · lugusid: **416**
-Automaatselt õnnestus: **101/103**
+Saateid: **104** · lugusid: **420**
+Automaatselt õnnestus: **102/104**
 
 ## Vajavad käsitsi sisestamist → `data/overrides.json`
 
