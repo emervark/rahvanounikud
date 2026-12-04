@@ -1,5 +1,55 @@
 [
   {
+    "guid": "f0a3d75e-5a5e-4d24-93bc-2568a1e97609",
+    "title": "Igipõline bändimees Rein Fuks: sooloartistina välja tulemine on nagu palja tilliga Raekoja platsile minemine",
+    "publishedAt": "2026-12-04T10:50:20.000Z",
+    "chooser": null,
+    "guests": [],
+    "songs": [
+      {
+        "artists": [
+          "Karl-Erik Taukar",
+          "Koit Toome",
+          "Kermo Murel"
+        ],
+        "artistsRaw": "Karl-Erik Taukar, Koit Toome, Kermo Murel",
+        "title": "Jagamise aeg",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Rema",
+          "Wizkid"
+        ],
+        "artistsRaw": "Rema, Wizkid",
+        "title": "Feel Alright",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "qwerty express"
+        ],
+        "artistsRaw": "qwerty express",
+        "title": "n2ts tallamustris",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Sea Horses"
+        ],
+        "artistsRaw": "Sea Horses",
+        "title": "The Grass Singing",
+        "chooser": null,
+        "note": null
+      }
+    ],
+    "unparsedLines": [],
+    "status": "ok"
+  },
+  {
     "guid": "78989796-f8ce-403b-9ee1-835545946303",
     "title": "Räppar ja poppar Säm: Uue plaadiga pingutasin märksa rohkem kui eelmistega",
     "publishedAt": "2026-11-27T14:15:47.000Z",

@@ -4,7 +4,7 @@
     <atom:link href="https://api.delfi.ee/media-api-podcast-worker/v1/rss-feed/33d58660-ca9f-4b57-bb79-27629e949861.rss" rel="self" type="application/rss+xml"/>
     <title>Muusikanõunikud</title>
     <pubDate>Tue, 05 Mar 2024 09:17:28 GMT</pubDate>
-    <lastBuildDate>Fri, 27 Nov 2026 14:53:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:26:49 GMT</lastBuildDate>
     <ttl>60</ttl>
     <language>et</language>
     <copyright>All rights reserved</copyright>
@@ -22,6 +22,42 @@
       <url>https://images.delfi.ee/media-api-image-cropper/v1/da675a0b-9072-4b0b-a8d6-a67637e3d05e.jpg?r=1:1</url>
     </image>
     <itunes:category text="Society &amp; Culture"/>
+    <item>
+      <guid isPermaLink="false">f0a3d75e-5a5e-4d24-93bc-2568a1e97609</guid>
+      <title>Igipõline bändimees Rein Fuks: sooloartistina välja tulemine on nagu palja tilliga Raekoja platsile minemine</title>
+      <pubDate>Fri, 04 Dec 2026 10:50:20 GMT</pubDate>
+      <itunes:duration>01:22:37</itunes:duration>
+      <itunes:author>Delfi Meedia</itunes:author>
+      <itunes:summary>„Muusikanõunikel” on külas Eesti number üks indimees – teenekas muusik ja laulja Rein Fuks.
+
+Rein Fuksil ilmus eelmisel nädalal sooloalbum „Ma tegin ju nalja”. Muusikas on tegev olnud 1990ndate keskpaigast alates – tema eestvõttel on tegutsenud shoegaze’i-ansambel Pia Fraus ja indifolgi duo Imandra Lake.
+
+Reinu sõnul oli ta sooloalbumile jõudnud lood juba ammu kirjutanud ja need seisid tal kõvakettal.
+
+„Aga lihtsalt juhtus niimoodi, et kuna need lood olid okeid,” räägib Rein, „siis mõtlesin, et need peaks võib-olla kellelegi teisele andma. Ma ei suutnud välja mõelda, kellele. Poole peaga midagi mõtlesin, kuid lõpuks tundus, et võib-olla on see materjal ikkagi liiga isiklik. Ma ei kujutanud ette, et näiteks Lenna hakkaks neid laulma.”
+
+Fuks väidab, et ta on igipõline bändimees, kellele meeldib bändis musitseerimise juures selle sotsiaalne külg. „Kui sa peas ei kujuta end ette sooloartistina, siis see on ikkagi selline palja tilliga Raekoja platsile minemine, et: „Jees, siin ma olen!!”,” räägib ta.
+
+Saatejuhi Raul Saaremetsa valikul hinnati järgmisi lugusid:
+
+• Karl-Erik Taukar, Koit Toome, Kermo Murel „Jagamise aeg”
+
+• Rema, Wizkid „Feel Alright”
+
+• qwerty express „n2ts tallamustris”
+
+• Sea Horses „The Grass Singing”
+
+Milline lugu võitis? Kuula podcast’ist!
+
+„Muusikanõunikud” läheb eetrisse koostöös Muusikalinn Tallinna, Converse Eesti ja Tepsliga.
+
+Jälgi „Muusikanõunikke” Instagramis: @muusikan6unikud</itunes:summary>
+      <itunes:subtitle>„Muusikanõunikel” on külas Eesti number üks...</itunes:subtitle>
+      <description>&lt;p&gt;„Muusikanõunikel” on külas Eesti number üks indimees – teenekas muusik ja laulja Rein Fuks.&lt;/p&gt;&lt;p&gt;Rein Fuksil ilmus eelmisel nädalal sooloalbum „Ma tegin ju nalja”. Muusikas on tegev olnud 1990ndate keskpaigast alates – tema eestvõttel on tegutsenud shoegaze’i-ansambel Pia Fraus ja indifolgi duo Imandra Lake.&lt;/p&gt;&lt;p&gt;Reinu sõnul oli ta sooloalbumile jõudnud lood juba ammu kirjutanud ja need seisid tal kõvakettal.&lt;/p&gt;&lt;p&gt;„Aga lihtsalt juhtus niimoodi, et kuna need lood olid okeid,” räägib Rein, „siis mõtlesin, et need peaks võib-olla kellelegi teisele andma. Ma ei suutnud välja mõelda, kellele. Poole peaga midagi mõtlesin, kuid lõpuks tundus, et võib-olla on see materjal ikkagi liiga isiklik. Ma ei kujutanud ette, et näiteks Lenna hakkaks neid laulma.”&lt;/p&gt;&lt;p&gt;Fuks väidab, et ta on igipõline bändimees, kellele meeldib bändis musitseerimise juures selle sotsiaalne külg. „Kui sa peas ei kujuta end ette sooloartistina, siis see on ikkagi selline palja tilliga Raekoja platsile minemine, et: „Jees, siin ma olen!!”,” räägib ta.&lt;/p&gt;&lt;p&gt;Saatejuhi Raul Saaremetsa valikul hinnati järgmisi lugusid:&lt;/p&gt;&lt;p&gt;• Karl-Erik Taukar, Koit Toome, Kermo Murel „Jagamise aeg”&lt;/p&gt;&lt;p&gt;• Rema, Wizkid „Feel Alright”&lt;/p&gt;&lt;p&gt;• qwerty express „n2ts tallamustris”&lt;/p&gt;&lt;p&gt;• Sea Horses „The Grass Singing”&lt;/p&gt;&lt;p&gt;Milline lugu võitis? Kuula podcast’ist!&lt;/p&gt;&lt;p&gt;„Muusikanõunikud” läheb eetrisse koostöös Muusikalinn Tallinna, Converse Eesti ja Tepsliga.&lt;/p&gt;&lt;p&gt;Jälgi „Muusikanõunikke” Instagramis: @muusikan6unikud&lt;/p&gt;</description>
+      <enclosure url="https://api.delfi.ee/media-api-podcast-worker/v1/media/f0a3d75e-5a5e-4d24-93bc-2568a1e97609/file/a3a0ca4f-38bd-4c94-a3ee-257da6fa88c2.mp3" type="audio/mpeg" length="118995375"/>
+      <itunes:image href="https://images.delfi.ee/media-api-image-cropper/v1/da675a0b-9072-4b0b-a8d6-a67637e3d05e.jpg?r=1:1"/>
+    </item>
     <item>
       <guid isPermaLink="false">78989796-f8ce-403b-9ee1-835545946303</guid>
       <title>Räppar ja poppar Säm: Uue plaadiga pingutasin märksa rohkem kui eelmistega</title>
