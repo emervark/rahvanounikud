@@ -1,5 +1,55 @@
 [
   {
+    "guid": "b7685b41-f403-4b19-974b-257e2d3350f6",
+    "title": "Prodigypoiss Beebi: fännide jaoks ei olnud meie suunamuutus loomulik",
+    "publishedAt": "2026-12-11T11:29:36.000Z",
+    "chooser": null,
+    "guests": [],
+    "songs": [
+      {
+        "artists": [
+          "Meisterjaan",
+          "Valge Tüdruk"
+        ],
+        "artistsRaw": "Meisterjaan, Valge Tüdruk",
+        "title": "La Valse of the Bum",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Don Toliver",
+          "Tame Impala",
+          "FKA twigs"
+        ],
+        "artistsRaw": "Don Toliver feat Tame Impala, FKA twigs",
+        "title": "Vogue",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Karjakoer"
+        ],
+        "artistsRaw": "Karjakoer",
+        "title": "Money’n’Drugs",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "The Easy Eight"
+        ],
+        "artistsRaw": "The Easy Eight",
+        "title": "Shut Me Out",
+        "chooser": null,
+        "note": null
+      }
+    ],
+    "unparsedLines": [],
+    "status": "ok"
+  },
+  {
     "guid": "f0a3d75e-5a5e-4d24-93bc-2568a1e97609",
     "title": "Igipõline bändimees Rein Fuks: sooloartistina välja tulemine on nagu palja tilliga Raekoja platsile minemine",
     "publishedAt": "2026-12-04T10:50:20.000Z",

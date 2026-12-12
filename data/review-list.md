@@ -1,11 +1,11 @@
 # Ülevaatamist vajavad lood
 
-Koostatud failist `data/episodes.json` (105 saadet, 432 lugu). Kindluse lävi on 0.72; alla 0.85 loeme kahtlaseks.
+Koostatud failist `data/episodes.json` (106 saadet, 436 lugu). Kindluse lävi on 0.72; alla 0.85 loeme kahtlaseks.
 
 | Korv | Lugusid |
 |---|---|
-| Kahtlane link üleval | 6 |
-| Pakkumine olemas, link puudub | 11 |
+| Kahtlane link üleval | 7 |
+| Pakkumine olemas, link puudub | 13 |
 | Kumbki link puudub | 0 |
 | YouTube veel otsimata | 0 |
 
@@ -43,6 +43,12 @@ mõttetuks.
   https://www.youtube.com/watch?v=xTr7zbC5njg
 - Otsi ise: [YouTube](https://www.youtube.com/results?search_query=karjakoer%2C%20trapm%20MASHA%20JA%20KARU) · [Spotify](https://open.spotify.com/search/karjakoer%2C%20trapm%20MASHA%20JA%20KARU)
 
+### Meisterjaan, Valge Tüdruk — La Valse of the Bum
+`b7685b41-meisterjaan-la-valse-of-the-bum` · saade 106 · 2026-12-11
+- **Spotify 0,82** → Meisterjaan, White Girl — La Valse of the Bum
+  https://open.spotify.com/track/2IJDPE5ar4wjMZd1TdQZAw
+- Otsi ise: [YouTube](https://www.youtube.com/results?search_query=Meisterjaan%2C%20Valge%20T%C3%BCdruk%20La%20Valse%20of%20the%20Bum) · [Spotify](https://open.spotify.com/search/Meisterjaan%2C%20Valge%20T%C3%BCdruk%20La%20Valse%20of%20the%20Bum)
+
 ### Heleza, Karl Killing — Mis oleks võinud olla
 `d234c6bc-heleza-mis-oleks-voinud-olla` · saade 98 · 2026-10-15
 - **YouTube 0,82** → mis oleks võinud olla?
@@ -69,12 +75,18 @@ osa on täiesti mööda, osa on õige lugu vales versioonis.
 - **0,36** Rulers of the Deep — Imagine Where You Are — saade 101 · 2026-11-06
   - pakub: Rulers, MovingCastleVEVO — Don't Mind → https://www.youtube.com/watch?v=HM71GYqJ2HY
   - `96cc7cc0-rulers-of-the-deep-imagine-where-you-are` · [otsi](https://www.youtube.com/results?search_query=Rulers%20of%20the%20Deep%20Imagine%20Where%20You%20Are)
+- **0,20** The Easy Eight — Shut Me Out — saade 106 · 2026-12-11
+  - pakub: The Black Eyed Peas, BlackEyedPeasVEVO — Shut Up → https://www.youtube.com/watch?v=KRzMtlZjXpU
+  - `b7685b41-the-easy-eight-shut-me-out` · [otsi](https://www.youtube.com/results?search_query=The%20Easy%20Eight%20Shut%20Me%20Out)
 - **0,13** Sea Horses — The Grass Singing — saade 105 · 2026-12-04
   - pakub: Fjordborn — Sagas of the Grass Sea → https://www.youtube.com/watch?v=NxB2ikxekUk
   - `f0a3d75e-sea-horses-the-grass-singing` · [otsi](https://www.youtube.com/results?search_query=Sea%20Horses%20The%20Grass%20Singing)
 - **0,01** Kergo Klubi — Kergo Klubi räpp — saade 5 · 2024-04-05
   - pakub: Yung Lord — Yung Lord – ДЕВОЧКА ЛАМБО (Prod. Call Me G) → https://www.youtube.com/watch?v=OMDz9uYw96w
   - `bf14f06b-kergo-klubi-kergo-klubi-rapp` · [otsi](https://www.youtube.com/results?search_query=Kergo%20Klubi%20Kergo%20Klubi%20r%C3%A4pp)
+- **0,00** Karjakoer — Money’n’Drugs — saade 106 · 2026-12-11
+  - pakub: —
+  - `b7685b41-karjakoer-money-n-drugs` · [otsi](https://www.youtube.com/results?search_query=Karjakoer%20Money%E2%80%99n%E2%80%99Drugs)
 - **0,00** Kristjan Glück — Lootusetu muusika — saade 103 · 2026-11-20
   - pakub: —
   - `a2272fd9-kristjan-gluck-lootusetu-muusika` · [otsi](https://www.youtube.com/results?search_query=Kristjan%20Gl%C3%BCck%20Lootusetu%20muusika)

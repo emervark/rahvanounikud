@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:04:34.464Z",
+  "generatedAt": "2026-12-12T04:19:25.828Z",
   "podcast": {
     "id": "33d58660-ca9f-4b57-bb79-27629e949861",
     "title": "Muusikanõunikud",
@@ -16,13 +16,117 @@
     "coverImageUrl": "https://images.delfi.ee/media-api-image-cropper/v1/da675a0b-9072-4b0b-a8d6-a67637e3d05e.jpg?r=1:1"
   },
   "stats": {
-    "episodes": 105,
-    "songs": 432,
-    "withSpotify": 393,
-    "withYoutube": 413,
+    "episodes": 106,
+    "songs": 436,
+    "withSpotify": 397,
+    "withYoutube": 414,
     "withCriticScore": 4
   },
   "episodes": [
+    {
+      "guid": "b7685b41-f403-4b19-974b-257e2d3350f6",
+      "title": "Prodigypoiss Beebi: fännide jaoks ei olnud meie suunamuutus loomulik",
+      "publishedAt": "2026-12-11T11:29:36.000Z",
+      "duration": "01:13:30",
+      "durationSeconds": 4410,
+      "description": "„Muusikanõunikes” on sel nädalal külaliskriitikuks räppbändi Prodigyboys liige Beebi.\nJüri alevikust pärit räpirühmitusel Prodigyboys ilmus oktoobri lõpus uus album „Moosekandid”.\nPlaat on bändi jaoks oluline suunamuutus. Kui nad viljelesid eelmisel plaadil „Nihilism” käredat rage-räppi, siis värskel heliplaadil esitavad nad pehmemat funk- ja house-muusikat.\nBeebi väitel sai „Moosekandid” tehtud ka eesmärgiga, et plaat võimalikult hästi lendaks (saaks populaarseks – S. N.), ning eelmisel albumil tegid nad märksa alternatiivsemat muusikat.\nKas see muutus rage-räpist pehmema muusika suunas tuli bändile loomulikult, küsib Saaremets ning Beebi vastab: „See oli üsna loomulik. Meie fännide jaoks ei olnud see kindlasti loomulik. Kui meil oli möödunud nädalal kontsert, siis kontserdi ajal olid isegi telefonid üleval: „Mängi, kuule, mängi eelmiselt albumilt palun midagi!”\nAga meile oli loomulik, sest olime eelmisest juba väsinud ja tahtsime midagi muud teha.”\nBeebi sõnul tuleb neile varasemate fännide tagasisidet ka sotsiaalmeedias, kus postitatakse näiteks tema pilt ja kirjutatakse alla RIP.\nSaatejuhi Raul Saaremetsa valikul hinnati järgmisi lugusid:\n• Meisterjaan, Valge Tüdruk „La Valse of the Bum”\n• Don Toliver feat Tame Impala, FKA twigs „Vogue”\n• Karjakoer „Money’n’Drugs”\n• The Easy Eight „Shut Me Out”\nMilline lugu võitis? Kuula podcast’ist!\n„Muusikanõunikud” läheb eetrisse koostöös Muusikalinn Tallinna, Converse Eesti ja Tepsliga.\nJälgi „Muusikanõunikke” Instagramis: @muusikan6unikud",
+      "audioUrl": "https://api.delfi.ee/media-api-podcast-worker/v1/media/b7685b41-f403-4b19-974b-257e2d3350f6/file/f8edbdff-ab55-4f06-9443-9f7c640641a4.mp3",
+      "coverImageUrl": "https://images.delfi.ee/media-api-image-cropper/v1/da675a0b-9072-4b0b-a8d6-a67637e3d05e.jpg?r=1:1",
+      "delfiUrl": "https://tasku.delfi.ee/podcast/33d58660-ca9f-4b57-bb79-27629e949861/b7685b41-f403-4b19-974b-257e2d3350f6",
+      "spotifyEpisodeId": "58V6DOE2PrzTvtwQtRI5TH",
+      "chooser": null,
+      "guests": [],
+      "source": "automaatne",
+      "songs": [
+        {
+          "artists": [
+            "Meisterjaan",
+            "Valge Tüdruk"
+          ],
+          "artistsRaw": "Meisterjaan, Valge Tüdruk",
+          "title": "La Valse of the Bum",
+          "chooser": null,
+          "note": null,
+          "id": "b7685b41-meisterjaan-la-valse-of-the-bum",
+          "spotifyId": "2IJDPE5ar4wjMZd1TdQZAw",
+          "youtubeId": null,
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/Meisterjaan%20Valge%20T%C3%BCdruk%20La%20Valse%20of%20the%20Bum",
+            "youtube": "https://www.youtube.com/results?search_query=Meisterjaan%20Valge%20T%C3%BCdruk%20La%20Valse%20of%20the%20Bum",
+            "bandcamp": "https://bandcamp.com/search?q=Meisterjaan%20Valge%20T%C3%BCdruk%20La%20Valse%20of%20the%20Bum"
+          }
+        },
+        {
+          "artists": [
+            "Don Toliver",
+            "Tame Impala",
+            "FKA twigs"
+          ],
+          "artistsRaw": "Don Toliver feat Tame Impala, FKA twigs",
+          "title": "Vogue",
+          "chooser": null,
+          "note": null,
+          "id": "b7685b41-don-toliver-vogue",
+          "spotifyId": "0KZi2EIPlUGzm75Mcp9MGo",
+          "youtubeId": "VU_CbRPTsus",
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/Don%20Toliver%20Tame%20Impala%20FKA%20twigs%20Vogue",
+            "youtube": "https://www.youtube.com/results?search_query=Don%20Toliver%20Tame%20Impala%20FKA%20twigs%20Vogue",
+            "bandcamp": "https://bandcamp.com/search?q=Don%20Toliver%20Tame%20Impala%20FKA%20twigs%20Vogue"
+          }
+        },
+        {
+          "artists": [
+            "Karjakoer"
+          ],
+          "artistsRaw": "Karjakoer",
+          "title": "Money’n’Drugs",
+          "chooser": null,
+          "note": null,
+          "id": "b7685b41-karjakoer-money-n-drugs",
+          "spotifyId": "0APAOZ8d9PgcsJB1zeQXwP",
+          "youtubeId": null,
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/Karjakoer%20Money%E2%80%99n%E2%80%99Drugs",
+            "youtube": "https://www.youtube.com/results?search_query=Karjakoer%20Money%E2%80%99n%E2%80%99Drugs",
+            "bandcamp": "https://bandcamp.com/search?q=Karjakoer%20Money%E2%80%99n%E2%80%99Drugs"
+          }
+        },
+        {
+          "artists": [
+            "The Easy Eight"
+          ],
+          "artistsRaw": "The Easy Eight",
+          "title": "Shut Me Out",
+          "chooser": null,
+          "note": null,
+          "id": "b7685b41-the-easy-eight-shut-me-out",
+          "spotifyId": "6qJwa5C5H4ltIvoZ1fTNB5",
+          "youtubeId": null,
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/The%20Easy%20Eight%20Shut%20Me%20Out",
+            "youtube": "https://www.youtube.com/results?search_query=The%20Easy%20Eight%20Shut%20Me%20Out",
+            "bandcamp": "https://bandcamp.com/search?q=The%20Easy%20Eight%20Shut%20Me%20Out"
+          }
+        }
+      ]
+    },
     {
       "guid": "f0a3d75e-5a5e-4d24-93bc-2568a1e97609",
       "title": "Igipõline bändimees Rein Fuks: sooloartistina välja tulemine on nagu palja tilliga Raekoja platsile minemine",

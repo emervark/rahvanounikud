@@ -3533,5 +3533,40 @@
     "confidence": 0.23,
     "bestGuess": "Nymphalid — The Grass Roots Groove",
     "bestGuessId": "2R1pczGQAIDJUpFNjyV28v"
+  },
+  "b7685b41-meisterjaan-la-valse-of-the-bum": {
+    "id": "2IJDPE5ar4wjMZd1TdQZAw",
+    "name": "La Valse of the Bum",
+    "artists": [
+      "Meisterjaan",
+      "White Girl"
+    ],
+    "confidence": 0.825
+  },
+  "b7685b41-don-toliver-vogue": {
+    "id": "0KZi2EIPlUGzm75Mcp9MGo",
+    "name": "VOGUE (feat. Tame Impala & FKA Twigs)",
+    "artists": [
+      "Don Toliver",
+      "Tame Impala",
+      "FKA twigs"
+    ],
+    "confidence": 0.98
+  },
+  "b7685b41-karjakoer-money-n-drugs": {
+    "id": "0APAOZ8d9PgcsJB1zeQXwP",
+    "name": "MONEYnDRUGS",
+    "artists": [
+      "karjakoer"
+    ],
+    "confidence": 1
+  },
+  "b7685b41-the-easy-eight-shut-me-out": {
+    "id": "6qJwa5C5H4ltIvoZ1fTNB5",
+    "name": "Shut Me Out",
+    "artists": [
+      "The Easy Eight"
+    ],
+    "confidence": 1
   }
 }
