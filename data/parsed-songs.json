@@ -1,5 +1,53 @@
 [
   {
+    "guid": "7628d855-1e0d-4225-bd1f-bcb892657e70",
+    "title": "Paavli Kultuurivabriku asutaja Roman Demtšenko: meil on olnud rekordaasta, aga pangaarvel ulub tuul",
+    "publishedAt": "2026-12-18T11:26:21.000Z",
+    "chooser": null,
+    "guests": [],
+    "songs": [
+      {
+        "artists": [
+          "Alonette"
+        ],
+        "artistsRaw": "Alonette",
+        "title": "When The Light",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "God’s Algorithm"
+        ],
+        "artistsRaw": "God’s Algorithm",
+        "title": "Soft",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Renor Tibar"
+        ],
+        "artistsRaw": "Renor Tibar",
+        "title": "Estonia Hardcore",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "YL Hoi",
+          "The Bug"
+        ],
+        "artistsRaw": "YL Hoi & The Bug",
+        "title": "It Is What It Is",
+        "chooser": null,
+        "note": null
+      }
+    ],
+    "unparsedLines": [],
+    "status": "ok"
+  },
+  {
     "guid": "b7685b41-f403-4b19-974b-257e2d3350f6",
     "title": "Prodigypoiss Beebi: fännide jaoks ei olnud meie suunamuutus loomulik",
     "publishedAt": "2026-12-11T11:29:36.000Z",

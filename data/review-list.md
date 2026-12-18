@@ -1,11 +1,11 @@
 # Ülevaatamist vajavad lood
 
-Koostatud failist `data/episodes.json` (106 saadet, 436 lugu). Kindluse lävi on 0.72; alla 0.85 loeme kahtlaseks.
+Koostatud failist `data/episodes.json` (107 saadet, 440 lugu). Kindluse lävi on 0.72; alla 0.85 loeme kahtlaseks.
 
 | Korv | Lugusid |
 |---|---|
 | Kahtlane link üleval | 7 |
-| Pakkumine olemas, link puudub | 13 |
+| Pakkumine olemas, link puudub | 15 |
 | Kumbki link puudub | 0 |
 | YouTube veel otsimata | 0 |
 
@@ -72,12 +72,18 @@ osa on täiesti mööda, osa on õige lugu vales versioonis.
 - **0,45** Tyler Ballgame — Tell Me Why — saade 102 · 2026-11-13
   - pakub: Release — Tell Me Why → https://www.youtube.com/watch?v=IoOiz_03FpQ
   - `5dce2514-tyler-ballgame-tell-me-why` · [otsi](https://www.youtube.com/results?search_query=Tyler%20Ballgame%20Tell%20Me%20Why)
+- **0,36** Alonette — When The Light — saade 107 · 2026-12-18
+  - pakub: Alouette, The Piano Fox — Watch & Learn! Interactive Kids Cartoon Piano Tutorial Short → https://www.youtube.com/watch?v=NCmfs5zyCbs
+  - `7628d855-alonette-when-the-light` · [otsi](https://www.youtube.com/results?search_query=Alonette%20When%20The%20Light)
 - **0,36** Rulers of the Deep — Imagine Where You Are — saade 101 · 2026-11-06
   - pakub: Rulers, MovingCastleVEVO — Don't Mind → https://www.youtube.com/watch?v=HM71GYqJ2HY
   - `96cc7cc0-rulers-of-the-deep-imagine-where-you-are` · [otsi](https://www.youtube.com/results?search_query=Rulers%20of%20the%20Deep%20Imagine%20Where%20You%20Are)
 - **0,20** The Easy Eight — Shut Me Out — saade 106 · 2026-12-11
   - pakub: The Black Eyed Peas, BlackEyedPeasVEVO — Shut Up → https://www.youtube.com/watch?v=KRzMtlZjXpU
   - `b7685b41-the-easy-eight-shut-me-out` · [otsi](https://www.youtube.com/results?search_query=The%20Easy%20Eight%20Shut%20Me%20Out)
+- **0,18** YL Hoi & The Bug — It Is What It Is — saade 107 · 2026-12-18
+  - pakub: YL Hooi — Stranger → https://www.youtube.com/watch?v=AdRyLZDyJMI
+  - `7628d855-yl-hoi-it-is-what-it-is` · [otsi](https://www.youtube.com/results?search_query=YL%20Hoi%20%26%20The%20Bug%20It%20Is%20What%20It%20Is)
 - **0,13** Sea Horses — The Grass Singing — saade 105 · 2026-12-04
   - pakub: Fjordborn — Sagas of the Grass Sea → https://www.youtube.com/watch?v=NxB2ikxekUk
   - `f0a3d75e-sea-horses-the-grass-singing` · [otsi](https://www.youtube.com/results?search_query=Sea%20Horses%20The%20Grass%20Singing)

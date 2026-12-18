@@ -3568,5 +3568,39 @@
       "The Easy Eight"
     ],
     "confidence": 1
+  },
+  "7628d855-alonette-when-the-light": {
+    "id": "2rrSjfUoKuR1N5TeYgmHz0",
+    "name": "When the Light",
+    "artists": [
+      "Alonette"
+    ],
+    "confidence": 1
+  },
+  "7628d855-god-s-algorithm-soft": {
+    "id": "4k6CtKOSHMOCg6Jcbdy29z",
+    "name": "SOFT",
+    "artists": [
+      "God's ALGORITHM",
+      "Sean Leon"
+    ],
+    "confidence": 1
+  },
+  "7628d855-renor-tibar-estonia-hardcore": {
+    "id": "7rr3BILdIrB85OXZmqqcYg",
+    "name": "Estonia Hardcore",
+    "artists": [
+      "Renor Tibar"
+    ],
+    "confidence": 1
+  },
+  "7628d855-yl-hoi-it-is-what-it-is": {
+    "id": "0QIjIx3lcIHjppVmmADQ7s",
+    "name": "It Is What It Is",
+    "artists": [
+      "The Bug",
+      "YL Hooi"
+    ],
+    "confidence": 1
   }
 }

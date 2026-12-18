@@ -1,7 +1,11 @@
 -- GENEREERITUD failist data/episodes.json — ära muuda käsitsi.
--- Lugusid: 436. Uuenda käsuga: npm run seed:sql
+-- Lugusid: 440. Uuenda käsuga: npm run seed:sql
 
 INSERT INTO songs (id, episode_guid, artists, title, published_at) VALUES
+('7628d855-alonette-when-the-light', '7628d855-1e0d-4225-bd1f-bcb892657e70', 'Alonette', 'When The Light', '2026-12-18T11:26:21.000Z'),
+('7628d855-god-s-algorithm-soft', '7628d855-1e0d-4225-bd1f-bcb892657e70', 'God’s Algorithm', 'Soft', '2026-12-18T11:26:21.000Z'),
+('7628d855-renor-tibar-estonia-hardcore', '7628d855-1e0d-4225-bd1f-bcb892657e70', 'Renor Tibar', 'Estonia Hardcore', '2026-12-18T11:26:21.000Z'),
+('7628d855-yl-hoi-it-is-what-it-is', '7628d855-1e0d-4225-bd1f-bcb892657e70', 'YL Hoi & The Bug', 'It Is What It Is', '2026-12-18T11:26:21.000Z'),
 ('b7685b41-meisterjaan-la-valse-of-the-bum', 'b7685b41-f403-4b19-974b-257e2d3350f6', 'Meisterjaan, Valge Tüdruk', 'La Valse of the Bum', '2026-12-11T11:29:36.000Z'),
 ('b7685b41-don-toliver-vogue', 'b7685b41-f403-4b19-974b-257e2d3350f6', 'Don Toliver feat Tame Impala, FKA twigs', 'Vogue', '2026-12-11T11:29:36.000Z'),
 ('b7685b41-karjakoer-money-n-drugs', 'b7685b41-f403-4b19-974b-257e2d3350f6', 'Karjakoer', 'Money’n’Drugs', '2026-12-11T11:29:36.000Z'),
@@ -97,13 +101,13 @@ INSERT INTO songs (id, episode_guid, artists, title, published_at) VALUES
 ('d73035d0-suurell-metafoorid', 'd73035d0-462e-4994-aedf-0474be2244b3', 'SuurEll feat miauf', 'Metafoorid', '2026-04-24T06:10:26.000Z'),
 ('d73035d0-dean-blunt-478-freestyle', 'd73035d0-462e-4994-aedf-0474be2244b3', 'Dean Blunt, Celeste', '478 freestyle', '2026-04-24T06:10:26.000Z'),
 ('d73035d0-marco-tasane-eesti-jumalanna', 'd73035d0-462e-4994-aedf-0474be2244b3', 'Marco Tasane', 'Eesti jumalanna', '2026-04-24T06:10:26.000Z'),
-('d73035d0-oneohtrix-point-never-dim-stars', 'd73035d0-462e-4994-aedf-0474be2244b3', 'Oneohtrix Point Never', 'Dim Stars', '2026-04-24T06:10:26.000Z'),
+('d73035d0-oneohtrix-point-never-dim-stars', 'd73035d0-462e-4994-aedf-0474be2244b3', 'Oneohtrix Point Never', 'Dim Stars', '2026-04-24T06:10:26.000Z')
+ON CONFLICT(id) DO UPDATE SET episode_guid = excluded.episode_guid, artists = excluded.artists, title = excluded.title, published_at = excluded.published_at;
+INSERT INTO songs (id, episode_guid, artists, title, published_at) VALUES
 ('2700db98-olev-muska-chastushka-ii', '2700db98-fc89-4354-8112-6d3380972fc8', 'Olev Muska', 'Chastushka II', '2026-04-17T08:39:02.000Z'),
 ('2700db98-the-strokes-going-shopping', '2700db98-fc89-4354-8112-6d3380972fc8', 'The Strokes', 'Going Shopping', '2026-04-17T08:39:02.000Z'),
 ('2700db98-raul-go3', '2700db98-fc89-4354-8112-6d3380972fc8', 'Raul', 'Go3', '2026-04-17T08:39:02.000Z'),
-('2700db98-laufey-madwoman', '2700db98-fc89-4354-8112-6d3380972fc8', 'Laufey', 'Madwoman', '2026-04-17T08:39:02.000Z')
-ON CONFLICT(id) DO UPDATE SET episode_guid = excluded.episode_guid, artists = excluded.artists, title = excluded.title, published_at = excluded.published_at;
-INSERT INTO songs (id, episode_guid, artists, title, published_at) VALUES
+('2700db98-laufey-madwoman', '2700db98-fc89-4354-8112-6d3380972fc8', 'Laufey', 'Madwoman', '2026-04-17T08:39:02.000Z'),
 ('762d405c-pitsa-alitalia-sinuga-ta-jaab', '762d405c-b889-453b-90be-495fecefd2b4', 'Pitsa', 'alitalia (sinuga ta jääb)', '2026-04-08T14:50:48.000Z'),
 ('762d405c-ye-ft-ceelo-green-bully', '762d405c-b889-453b-90be-495fecefd2b4', 'Ye ft CeeLo Green', 'Bully', '2026-04-08T14:50:48.000Z'),
 ('762d405c-freak-street-pahupidi-ring', '762d405c-b889-453b-90be-495fecefd2b4', 'Freak Street', 'Pahupidi ring', '2026-04-08T14:50:48.000Z'),
@@ -199,13 +203,13 @@ INSERT INTO songs (id, episode_guid, artists, title, published_at) VALUES
 ('4dfa188b-gorillaz-the-manifesto', '4dfa188b-487e-4d24-b6cc-e22259becd9b', 'Gorillaz feat Treuno & Proof', 'The Manifesto', '2025-10-17T14:33:00.000Z'),
 ('4998e33a-margiiela-alexandria', '4998e33a-ccac-42a9-a0c1-82b887849d8b', 'margiiela', 'Alexandria', '2025-10-10T08:25:38.000Z'),
 ('4998e33a-taylor-swift-the-fate-of-ophelia', '4998e33a-ccac-42a9-a0c1-82b887849d8b', 'Taylor Swift', 'The Fate of Ophelia', '2025-10-10T08:25:38.000Z'),
-('4998e33a-kreemikast-onn-ilma-roomuta', '4998e33a-ccac-42a9-a0c1-82b887849d8b', 'Kreemikast', 'Õnn ilma rõõmuta', '2025-10-10T08:25:38.000Z'),
+('4998e33a-kreemikast-onn-ilma-roomuta', '4998e33a-ccac-42a9-a0c1-82b887849d8b', 'Kreemikast', 'Õnn ilma rõõmuta', '2025-10-10T08:25:38.000Z')
+ON CONFLICT(id) DO UPDATE SET episode_guid = excluded.episode_guid, artists = excluded.artists, title = excluded.title, published_at = excluded.published_at;
+INSERT INTO songs (id, episode_guid, artists, title, published_at) VALUES
 ('4998e33a-dry-cleaning-hit-my-head-all-day', '4998e33a-ccac-42a9-a0c1-82b887849d8b', 'Dry Cleaning', 'Hit My Head All Day', '2025-10-10T08:25:38.000Z'),
 ('f247c45d-white-girl-ma-ei-taha', 'f247c45d-04ba-4b8c-846d-5e7aaf06b13c', 'White Girl', 'Ma ei taha', '2025-10-03T11:59:00.000Z'),
 ('f247c45d-danny-brown-stardust', 'f247c45d-04ba-4b8c-846d-5e7aaf06b13c', 'Danny Brown', 'Stardust', '2025-10-03T11:59:00.000Z'),
-('f247c45d-heleenyum-siren-remix', 'f247c45d-04ba-4b8c-846d-5e7aaf06b13c', 'Heleenyum', 'Siren (Remix)', '2025-10-03T11:59:00.000Z')
-ON CONFLICT(id) DO UPDATE SET episode_guid = excluded.episode_guid, artists = excluded.artists, title = excluded.title, published_at = excluded.published_at;
-INSERT INTO songs (id, episode_guid, artists, title, published_at) VALUES
+('f247c45d-heleenyum-siren-remix', 'f247c45d-04ba-4b8c-846d-5e7aaf06b13c', 'Heleenyum', 'Siren (Remix)', '2025-10-03T11:59:00.000Z'),
 ('f247c45d-juana-molina-siestas-ahi', 'f247c45d-04ba-4b8c-846d-5e7aaf06b13c', 'Juana Molina', 'Siestas Ahi', '2025-10-03T11:59:00.000Z'),
 ('e9622d5d-daniel-levi-following-the-lost', 'e9622d5d-4aa3-4f8b-9e73-7df8d40d1da0', 'Daniel Levi', 'Following The Lost', '2025-09-26T08:50:00.000Z'),
 ('e9622d5d-jonas-f-k-nadal', 'e9622d5d-4aa3-4f8b-9e73-7df8d40d1da0', 'jonas.f.k.', 'Nädal', '2025-09-26T08:50:00.000Z'),
@@ -301,13 +305,13 @@ INSERT INTO songs (id, episode_guid, artists, title, published_at) VALUES
 ('a68b491a-omar-s-something-real', 'a68b491a-432c-4cd9-a965-a2bde24baa37', 'Omar S & Desire', 'Something Real', '2025-01-31T07:09:19.000Z'),
 ('4f7d1d5a-tungevaag-liis-lemsalu-solodance', '4f7d1d5a-9788-4caa-b225-718e5e61e873', 'Tungevaag + Liis Lemsalu', 'Solodance', '2025-01-24T12:00:00.000Z'),
 ('4f7d1d5a-ela-minus-i-want-to-do-better', '4f7d1d5a-9788-4caa-b225-718e5e61e873', 'Ela Minus', 'I Want To Do Better', '2025-01-24T12:00:00.000Z'),
-('4f7d1d5a-merilin-malk-dilemma', '4f7d1d5a-9788-4caa-b225-718e5e61e873', 'Merilin Mälk', 'Dilemma', '2025-01-24T12:00:00.000Z'),
+('4f7d1d5a-merilin-malk-dilemma', '4f7d1d5a-9788-4caa-b225-718e5e61e873', 'Merilin Mälk', 'Dilemma', '2025-01-24T12:00:00.000Z')
+ON CONFLICT(id) DO UPDATE SET episode_guid = excluded.episode_guid, artists = excluded.artists, title = excluded.title, published_at = excluded.published_at;
+INSERT INTO songs (id, episode_guid, artists, title, published_at) VALUES
 ('4f7d1d5a-bad-bunny-dtmf', '4f7d1d5a-9788-4caa-b225-718e5e61e873', 'Bad Bunny', 'DTMF', '2025-01-24T12:00:00.000Z'),
 ('c4d6132b-bedwetters-koik-muu-voib-oodata', 'c4d6132b-4f85-41c1-8be2-353c4377b421', 'Bedwetters & Anne Veski', 'Kõik muu võib oodata', '2025-01-17T07:25:19.000Z'),
 ('c4d6132b-lambrini-girls-bad-apples', 'c4d6132b-4f85-41c1-8be2-353c4377b421', 'Lambrini Girls', 'Bad Apples', '2025-01-17T07:25:19.000Z'),
-('c4d6132b-jarek-kasar-endrofiin-fagin', 'c4d6132b-4f85-41c1-8be2-353c4377b421', 'Jarek Kasar feat Jüri Vlassov', 'Endrofiin (Fagin)', '2025-01-17T07:25:19.000Z')
-ON CONFLICT(id) DO UPDATE SET episode_guid = excluded.episode_guid, artists = excluded.artists, title = excluded.title, published_at = excluded.published_at;
-INSERT INTO songs (id, episode_guid, artists, title, published_at) VALUES
+('c4d6132b-jarek-kasar-endrofiin-fagin', 'c4d6132b-4f85-41c1-8be2-353c4377b421', 'Jarek Kasar feat Jüri Vlassov', 'Endrofiin (Fagin)', '2025-01-17T07:25:19.000Z'),
 ('c4d6132b-jungle-keep-me-satisfied', 'c4d6132b-4f85-41c1-8be2-353c4377b421', 'Jungle', 'Keep Me Satisfied', '2025-01-17T07:25:19.000Z'),
 ('59255337-karl-killing-vastased', '59255337-cb7e-4423-a7c2-c632495c0d45', 'Karl Killing', 'Vastased', '2024-12-20T12:00:06.000Z'),
 ('59255337-laurel-2-metsa-elf', '59255337-cb7e-4423-a7c2-c632495c0d45', 'laurel 2', 'metsa elf', '2024-12-20T12:00:06.000Z'),
@@ -403,13 +407,13 @@ INSERT INTO songs (id, episode_guid, artists, title, published_at) VALUES
 ('2381b82b-hiatus-kaiyote-telescope', '2381b82b-7523-4b29-819c-5b0072d0fec8', 'Hiatus Kaiyote', 'Telescope', '2024-05-17T09:55:52.000Z'),
 ('32d48ca9-maris-pihlap-x-reket-kui-sa-vaid-teaks', '32d48ca9-5c03-4793-981f-35a4c286e754', 'Maris Pihlap x Reket', 'Kui sa vaid teaks', '2024-05-10T09:00:45.000Z'),
 ('32d48ca9-dua-lipa-end-of-an-era', '32d48ca9-5c03-4793-981f-35a4c286e754', 'Dua Lipa', 'End of an Era', '2024-05-10T09:00:45.000Z'),
-('32d48ca9-saaremets-koik-saab-korda', '32d48ca9-5c03-4793-981f-35a4c286e754', 'Saaremets', 'Kõik saab korda', '2024-05-10T09:00:45.000Z'),
+('32d48ca9-saaremets-koik-saab-korda', '32d48ca9-5c03-4793-981f-35a4c286e754', 'Saaremets', 'Kõik saab korda', '2024-05-10T09:00:45.000Z')
+ON CONFLICT(id) DO UPDATE SET episode_guid = excluded.episode_guid, artists = excluded.artists, title = excluded.title, published_at = excluded.published_at;
+INSERT INTO songs (id, episode_guid, artists, title, published_at) VALUES
 ('32d48ca9-kendrick-lamar-euphoria', '32d48ca9-5c03-4793-981f-35a4c286e754', 'Kendrick Lamar', 'Euphoria', '2024-05-10T09:00:45.000Z'),
 ('80e27b14-mari-liis-x-rhei-x-caater-ii-dimensioon', '80e27b14-73c6-48b4-bb2b-3ae025a2ef3b', 'Mari Liis x Rhei x Caater', 'II Dimensioon', '2024-05-03T09:49:03.000Z'),
 ('80e27b14-taylor-swift-florida', '80e27b14-73c6-48b4-bb2b-3ae025a2ef3b', 'Taylor Swift feat. Florence + The Machine', 'Florida!!!', '2024-05-03T09:49:03.000Z'),
-('80e27b14-beebi-broken-hearts', '80e27b14-73c6-48b4-bb2b-3ae025a2ef3b', 'beebi, jonts', 'broken hearts', '2024-05-03T09:49:03.000Z')
-ON CONFLICT(id) DO UPDATE SET episode_guid = excluded.episode_guid, artists = excluded.artists, title = excluded.title, published_at = excluded.published_at;
-INSERT INTO songs (id, episode_guid, artists, title, published_at) VALUES
+('80e27b14-beebi-broken-hearts', '80e27b14-73c6-48b4-bb2b-3ae025a2ef3b', 'beebi, jonts', 'broken hearts', '2024-05-03T09:49:03.000Z'),
 ('80e27b14-mark-knopfler-before-my-train-comes', '80e27b14-73c6-48b4-bb2b-3ae025a2ef3b', 'Mark Knopfler', 'Before My Train Comes', '2024-05-03T09:49:03.000Z'),
 ('d0450ebc-rain-x-ingra-seek-and-you-shall-find', 'd0450ebc-ef7f-41d0-b49b-f642ec2ccd37', 'RAIN X INGRA', 'Seek and You Shall Find', '2024-04-26T09:00:03.000Z'),
 ('d0450ebc-artemas-i-like-the-way-you-kiss-me', 'd0450ebc-ef7f-41d0-b49b-f642ec2ccd37', 'Artemas', 'i like the way you kiss me', '2024-04-26T09:00:03.000Z'),

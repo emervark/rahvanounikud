@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T04:19:25.828Z",
+  "generatedAt": "2026-12-18T13:24:33.876Z",
   "podcast": {
     "id": "33d58660-ca9f-4b57-bb79-27629e949861",
     "title": "Muusikanõunikud",
@@ -16,13 +16,115 @@
     "coverImageUrl": "https://images.delfi.ee/media-api-image-cropper/v1/da675a0b-9072-4b0b-a8d6-a67637e3d05e.jpg?r=1:1"
   },
   "stats": {
-    "episodes": 106,
-    "songs": 436,
-    "withSpotify": 397,
-    "withYoutube": 414,
+    "episodes": 107,
+    "songs": 440,
+    "withSpotify": 401,
+    "withYoutube": 416,
     "withCriticScore": 4
   },
   "episodes": [
+    {
+      "guid": "7628d855-1e0d-4225-bd1f-bcb892657e70",
+      "title": "Paavli Kultuurivabriku asutaja Roman Demtšenko: meil on olnud rekordaasta, aga pangaarvel ulub tuul",
+      "publishedAt": "2026-12-18T11:26:21.000Z",
+      "duration": "01:14:36",
+      "durationSeconds": 4476,
+      "description": "„Muusikanõunikel” on külas kontsertagentuuri Damn.Loud vedaja ning Paavli Kultuurivabriku asutanud Roman „Romcha” Demtšenko.\nKäesoleva aasta alguses astus Roman Paavli Kultuurivabriku tegevjuhi kohalt tagasi, et anda kontsertpaiga igapäevane juhtimine üle uuele meeskonnale.\nPärast juhi kohalt lahkumist on Romcha elanud suurema osa ajast väljaspool Eestit. Hetkel on ta mõneks ajaks Eestis tagasi.\nSaatejuht Raul Saaremetsa küsimusele, kas juhi kohast loobumine paistab tagantjärele ikka õige otsus, vastab Roman: „Muidugi oli õige otsus. Natukene raske on veel hinnata, sest aasta kokkuvõte ja muu alles tulevad, aga otsus oli õige, sest kui enam teha ei suutnud, siis enam teha ei suutnud. Samas on see mõnes mõttes ka vastuoluline. Ma pidin justkui puhkama, aga pähe kukkus ikka sada erinevat projekti, mis olid kõik väga lahedad ja kindlasti kõik tegemist väärt.”\nLõppevat aastat kokku võttes märgib Demtšenko, et Paavli Kultuurivabrikul on läinud justkui hästi. „Numbrite järgi on olnud täitsa rekordaasta ja oleme isegi päris kõvasti kasvanud. Aga see on selline: teed rohkem, inimesi käib rohkem, kulusid on rohkem. Lõpuks ikka üks suur mess.”\nJa pangakontol ulub tuul, uurib Saaremets.\n„Jah, täpselt nii,” kostab Romcha.\nKontsertagentuur Damn.Loud on asunud nüüd ka heliplaate välja andma. Just 11. detsembril ilmus neilt 7-tolline split-singel mürarock’i-ansamblite Fuzzolini ja Zahir muusikaga.\nVarem on neil ilmunud punkbändi Skoone singel ning Skoone ja Socialasylumi split-plaat.\nSaatejuhi Raul Saaremetsa valikul hinnati järgmisi lugusid:\n• Alonette „When The Light”\n• God’s Algorithm „Soft”\n• Renor Tibar „Estonia Hardcore”\n• YL Hoi & The Bug „It Is What It Is”\nMilline lugu võitis? Kuula podcast’ist!\n„Muusikanõunikud” läheb eetrisse koostöös Muusikalinn Tallinna, Converse Eesti ja Tepsliga.\nJälgi „Muusikanõunikke” Instagramis: @muusikan6unikud",
+      "audioUrl": "https://api.delfi.ee/media-api-podcast-worker/v1/media/7628d855-1e0d-4225-bd1f-bcb892657e70/file/db3c012a-4a7f-474b-9675-66e2f837b1a4.mp3",
+      "coverImageUrl": "https://images.delfi.ee/media-api-image-cropper/v1/da675a0b-9072-4b0b-a8d6-a67637e3d05e.jpg?r=1:1",
+      "delfiUrl": "https://tasku.delfi.ee/podcast/33d58660-ca9f-4b57-bb79-27629e949861/7628d855-1e0d-4225-bd1f-bcb892657e70",
+      "spotifyEpisodeId": "6YAxKMnTgtpMypA1UTfqhP",
+      "chooser": null,
+      "guests": [],
+      "source": "automaatne",
+      "songs": [
+        {
+          "artists": [
+            "Alonette"
+          ],
+          "artistsRaw": "Alonette",
+          "title": "When The Light",
+          "chooser": null,
+          "note": null,
+          "id": "7628d855-alonette-when-the-light",
+          "spotifyId": "2rrSjfUoKuR1N5TeYgmHz0",
+          "youtubeId": null,
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/Alonette%20When%20The%20Light",
+            "youtube": "https://www.youtube.com/results?search_query=Alonette%20When%20The%20Light",
+            "bandcamp": "https://bandcamp.com/search?q=Alonette%20When%20The%20Light"
+          }
+        },
+        {
+          "artists": [
+            "God’s Algorithm"
+          ],
+          "artistsRaw": "God’s Algorithm",
+          "title": "Soft",
+          "chooser": null,
+          "note": null,
+          "id": "7628d855-god-s-algorithm-soft",
+          "spotifyId": "4k6CtKOSHMOCg6Jcbdy29z",
+          "youtubeId": "cyYa3wFu6hE",
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/God%E2%80%99s%20Algorithm%20Soft",
+            "youtube": "https://www.youtube.com/results?search_query=God%E2%80%99s%20Algorithm%20Soft",
+            "bandcamp": "https://bandcamp.com/search?q=God%E2%80%99s%20Algorithm%20Soft"
+          }
+        },
+        {
+          "artists": [
+            "Renor Tibar"
+          ],
+          "artistsRaw": "Renor Tibar",
+          "title": "Estonia Hardcore",
+          "chooser": null,
+          "note": null,
+          "id": "7628d855-renor-tibar-estonia-hardcore",
+          "spotifyId": "7rr3BILdIrB85OXZmqqcYg",
+          "youtubeId": "8dFpVG64QVA",
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/Renor%20Tibar%20Estonia%20Hardcore",
+            "youtube": "https://www.youtube.com/results?search_query=Renor%20Tibar%20Estonia%20Hardcore",
+            "bandcamp": "https://bandcamp.com/search?q=Renor%20Tibar%20Estonia%20Hardcore"
+          }
+        },
+        {
+          "artists": [
+            "YL Hoi",
+            "The Bug"
+          ],
+          "artistsRaw": "YL Hoi & The Bug",
+          "title": "It Is What It Is",
+          "chooser": null,
+          "note": null,
+          "id": "7628d855-yl-hoi-it-is-what-it-is",
+          "spotifyId": "0QIjIx3lcIHjppVmmADQ7s",
+          "youtubeId": null,
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/YL%20Hoi%20The%20Bug%20It%20Is%20What%20It%20Is",
+            "youtube": "https://www.youtube.com/results?search_query=YL%20Hoi%20The%20Bug%20It%20Is%20What%20It%20Is",
+            "bandcamp": "https://bandcamp.com/search?q=YL%20Hoi%20The%20Bug%20It%20Is%20What%20It%20Is"
+          }
+        }
+      ]
+    },
     {
       "guid": "b7685b41-f403-4b19-974b-257e2d3350f6",
       "title": "Prodigypoiss Beebi: fännide jaoks ei olnud meie suunamuutus loomulik",

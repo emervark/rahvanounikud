@@ -443,7 +443,11 @@
     "b7685b41-f403-4b19-974b-257e2d3350f6::meisterjaan|valge tüdruk::la valse of the bum": "b7685b41-meisterjaan-la-valse-of-the-bum",
     "b7685b41-f403-4b19-974b-257e2d3350f6::don toliver|tame impala|fka twigs::vogue": "b7685b41-don-toliver-vogue",
     "b7685b41-f403-4b19-974b-257e2d3350f6::karjakoer::money’n’drugs": "b7685b41-karjakoer-money-n-drugs",
-    "b7685b41-f403-4b19-974b-257e2d3350f6::the easy eight::shut me out": "b7685b41-the-easy-eight-shut-me-out"
+    "b7685b41-f403-4b19-974b-257e2d3350f6::the easy eight::shut me out": "b7685b41-the-easy-eight-shut-me-out",
+    "7628d855-1e0d-4225-bd1f-bcb892657e70::alonette::when the light": "7628d855-alonette-when-the-light",
+    "7628d855-1e0d-4225-bd1f-bcb892657e70::god’s algorithm::soft": "7628d855-god-s-algorithm-soft",
+    "7628d855-1e0d-4225-bd1f-bcb892657e70::renor tibar::estonia hardcore": "7628d855-renor-tibar-estonia-hardcore",
+    "7628d855-1e0d-4225-bd1f-bcb892657e70::yl hoi|the bug::it is what it is": "7628d855-yl-hoi-it-is-what-it-is"
   },
   "byPosition": {
     "51067548-b2d2-4c49-b3db-e445a68c3a05::0": "51067548-an-marlen-tahtede-eest",
@@ -881,6 +885,10 @@
     "b7685b41-f403-4b19-974b-257e2d3350f6::0": "b7685b41-meisterjaan-la-valse-of-the-bum",
     "b7685b41-f403-4b19-974b-257e2d3350f6::1": "b7685b41-don-toliver-vogue",
     "b7685b41-f403-4b19-974b-257e2d3350f6::2": "b7685b41-karjakoer-money-n-drugs",
-    "b7685b41-f403-4b19-974b-257e2d3350f6::3": "b7685b41-the-easy-eight-shut-me-out"
+    "b7685b41-f403-4b19-974b-257e2d3350f6::3": "b7685b41-the-easy-eight-shut-me-out",
+    "7628d855-1e0d-4225-bd1f-bcb892657e70::0": "7628d855-alonette-when-the-light",
+    "7628d855-1e0d-4225-bd1f-bcb892657e70::1": "7628d855-god-s-algorithm-soft",
+    "7628d855-1e0d-4225-bd1f-bcb892657e70::2": "7628d855-renor-tibar-estonia-hardcore",
+    "7628d855-1e0d-4225-bd1f-bcb892657e70::3": "7628d855-yl-hoi-it-is-what-it-is"
   }
 }
