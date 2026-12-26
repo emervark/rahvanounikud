@@ -1,7 +1,7 @@
 # Parsimise raport
 
-Saateid: **107** · lugusid: **432**
-Automaatselt õnnestus: **105/107**
+Saateid: **108** · lugusid: **440**
+Automaatselt õnnestus: **106/108**
 
 ## Vajavad käsitsi sisestamist → `data/overrides.json`
 
@@ -10,6 +10,7 @@ Automaatselt õnnestus: **105/107**
 
 ## Ebatavaline lugude arv (vaata üle)
 
+- **8 lugu** · 2026-12-25 — „Muusikanõunike” kahetunnine erisaade: aasta parimad lood kistakse tükkideks või kiidetakse taevasse
 - **10 lugu** · 2025-12-23 — "Muusikanõunike” aastalõpu erisaates selgub, millisel kriitikul on kõige cool’im maitse
 - **10 lugu** · 2024-12-20 — „Muusikanõunike” aastalõpu erisaade – kolm ja pool tundi
 

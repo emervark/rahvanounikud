@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:24:33.876Z",
+  "generatedAt": "2026-12-26T22:24:44.573Z",
   "podcast": {
     "id": "33d58660-ca9f-4b57-bb79-27629e949861",
     "title": "Muusikanõunikud",
@@ -16,13 +16,199 @@
     "coverImageUrl": "https://images.delfi.ee/media-api-image-cropper/v1/da675a0b-9072-4b0b-a8d6-a67637e3d05e.jpg?r=1:1"
   },
   "stats": {
-    "episodes": 107,
-    "songs": 440,
-    "withSpotify": 401,
-    "withYoutube": 416,
+    "episodes": 108,
+    "songs": 448,
+    "withSpotify": 408,
+    "withYoutube": 421,
     "withCriticScore": 4
   },
   "episodes": [
+    {
+      "guid": "d2ddb9b1-0769-4a16-a50c-7234675b42f5",
+      "title": "„Muusikanõunike” kahetunnine erisaade: aasta parimad lood kistakse tükkideks või kiidetakse taevasse",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "duration": "02:10:17",
+      "durationSeconds": 7817,
+      "description": "Aastalõpu erisaates hindavad kriitikud üksteise selle aasta lemmiklugusid Eestist ja välismaalt.\n„Muusikanõunike” kahetunnises aastat kokku võtvas saates mängivad podcast’i osalised Merit Maarits, Siim Nestor, Raul Saaremets ja Valner Valme oma lemmiklugusid aastast 2026.\nLisaks heidetakse pilk Areeni ja ERRi kultuuriportaali aasta albumite edetabelitele, proovitakse aru saada, kas Eesti ja välismaa muusikapildis toimus olulisi muutusi, ning kõneldakse isiklikest muusikalistest seiklustest ja korda läinud hoovustest.\nÜhtlasi pakutakse kuulajatele jõululaua jututeemaks kultuuriline koloniseerimine.\nMuusikanõunike kaasa toodud lugudest sai Eesti lugudest kõige vähem punkte Siim Nestori kaasa toodud lugu, välismaistest lemmikutest kaotas aga Raul Saaremetsa valitud pala.\nKelle Eesti ja välismaised lood võitsid? Eks selgub saadet kuulates.\n\nKriitikud mängisid teineteisele hindamiseks järgmisi lugusid:\nmargiiela „September”\nRein Fuks „Võta mind kaasa”\nOumeen „Külm ja kõle siin meie vahel”\nSKIZØ „2kätt”\nDevon Rexi ft John T Gast „Breathstep”\nGodsalgorithm „Link Some (Took My Ice Off)”\nTwisted Teens „When We First Met”\nJustice, Michael McDonald „Starting From Zero”\n„Muusikanõunikud” läheb eetrisse koostöös Muusikalinn Tallinna, Converse Eesti ja Tepsliga.\nJälgi „Muusikanõunikke” Instagramis: @muusikan6unikud",
+      "audioUrl": "https://api.delfi.ee/media-api-podcast-worker/v1/media/d2ddb9b1-0769-4a16-a50c-7234675b42f5/file/5aaf0b1d-59b7-42bc-b181-77560de8b55e.mp3",
+      "coverImageUrl": "https://images.delfi.ee/media-api-image-cropper/v1/da675a0b-9072-4b0b-a8d6-a67637e3d05e.jpg?r=1:1",
+      "delfiUrl": "https://tasku.delfi.ee/podcast/33d58660-ca9f-4b57-bb79-27629e949861/d2ddb9b1-0769-4a16-a50c-7234675b42f5",
+      "spotifyEpisodeId": "0oe8r9Sdw1JwcMn6OsH7sS",
+      "chooser": null,
+      "guests": [],
+      "source": "kasitsi",
+      "songs": [
+        {
+          "artists": [
+            "margiiela"
+          ],
+          "artistsRaw": "margiiela",
+          "title": "September",
+          "chooser": null,
+          "note": null,
+          "id": "d2ddb9b1-margiiela-september",
+          "spotifyId": "3EFz8iwjlLduzp4F78PmQ2",
+          "youtubeId": "FWG6ErcVzvc",
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/margiiela%20September",
+            "youtube": "https://www.youtube.com/results?search_query=margiiela%20September",
+            "bandcamp": "https://bandcamp.com/search?q=margiiela%20September"
+          }
+        },
+        {
+          "artists": [
+            "Rein Fuks"
+          ],
+          "artistsRaw": "Rein Fuks",
+          "title": "Võta mind kaasa",
+          "chooser": null,
+          "note": null,
+          "id": "d2ddb9b1-rein-fuks-vota-mind-kaasa",
+          "spotifyId": "5QvFZoRVEZHAxcgkXsPwEY",
+          "youtubeId": "F38koAgJF_w",
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/Rein%20Fuks%20V%C3%B5ta%20mind%20kaasa",
+            "youtube": "https://www.youtube.com/results?search_query=Rein%20Fuks%20V%C3%B5ta%20mind%20kaasa",
+            "bandcamp": "https://bandcamp.com/search?q=Rein%20Fuks%20V%C3%B5ta%20mind%20kaasa"
+          }
+        },
+        {
+          "artists": [
+            "Oumeen"
+          ],
+          "artistsRaw": "Oumeen",
+          "title": "Külm ja kõle siin meie vahel",
+          "chooser": null,
+          "note": null,
+          "id": "d2ddb9b1-oumeen-kulm-ja-kole-siin-meie-vahel",
+          "spotifyId": "5y3f9rVn7SDcFEkcAUrDpd",
+          "youtubeId": null,
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/Oumeen%20K%C3%BClm%20ja%20k%C3%B5le%20siin%20meie%20vahel",
+            "youtube": "https://www.youtube.com/results?search_query=Oumeen%20K%C3%BClm%20ja%20k%C3%B5le%20siin%20meie%20vahel",
+            "bandcamp": "https://bandcamp.com/search?q=Oumeen%20K%C3%BClm%20ja%20k%C3%B5le%20siin%20meie%20vahel"
+          }
+        },
+        {
+          "artists": [
+            "SKIZØ"
+          ],
+          "artistsRaw": "SKIZØ",
+          "title": "2kätt",
+          "chooser": null,
+          "note": null,
+          "id": "d2ddb9b1-skizo-2katt",
+          "spotifyId": "7gQn06gUwe4sqVwvWC0ptR",
+          "youtubeId": "hCbngD5z400",
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/SKIZ%C3%98%202k%C3%A4tt",
+            "youtube": "https://www.youtube.com/results?search_query=SKIZ%C3%98%202k%C3%A4tt",
+            "bandcamp": "https://bandcamp.com/search?q=SKIZ%C3%98%202k%C3%A4tt"
+          }
+        },
+        {
+          "artists": [
+            "Devon Rexi ft John T Gast"
+          ],
+          "artistsRaw": "Devon Rexi ft John T Gast",
+          "title": "Breathstep",
+          "chooser": null,
+          "note": null,
+          "id": "d2ddb9b1-devon-rexi-ft-john-t-gast-breathstep",
+          "spotifyId": null,
+          "youtubeId": null,
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/Devon%20Rexi%20ft%20John%20T%20Gast%20Breathstep",
+            "youtube": "https://www.youtube.com/results?search_query=Devon%20Rexi%20ft%20John%20T%20Gast%20Breathstep",
+            "bandcamp": "https://bandcamp.com/search?q=Devon%20Rexi%20ft%20John%20T%20Gast%20Breathstep"
+          }
+        },
+        {
+          "artists": [
+            "Godsalgorithm"
+          ],
+          "artistsRaw": "Godsalgorithm",
+          "title": "Link Some (Took My Ice Off)",
+          "chooser": null,
+          "note": null,
+          "id": "d2ddb9b1-godsalgorithm-link-some-took-my-ice-off",
+          "spotifyId": "2v0W0Vz8cSvjpgLjJgyTAR",
+          "youtubeId": null,
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/Godsalgorithm%20Link%20Some%20(Took%20My%20Ice%20Off)",
+            "youtube": "https://www.youtube.com/results?search_query=Godsalgorithm%20Link%20Some%20(Took%20My%20Ice%20Off)",
+            "bandcamp": "https://bandcamp.com/search?q=Godsalgorithm%20Link%20Some%20(Took%20My%20Ice%20Off)"
+          }
+        },
+        {
+          "artists": [
+            "Twisted Teens"
+          ],
+          "artistsRaw": "Twisted Teens",
+          "title": "When We First Met",
+          "chooser": null,
+          "note": null,
+          "id": "d2ddb9b1-twisted-teens-when-we-first-met",
+          "spotifyId": "0IZidc7QyEhI3OLvxYinJM",
+          "youtubeId": "lfYH6XuHrhQ",
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/Twisted%20Teens%20When%20We%20First%20Met",
+            "youtube": "https://www.youtube.com/results?search_query=Twisted%20Teens%20When%20We%20First%20Met",
+            "bandcamp": "https://bandcamp.com/search?q=Twisted%20Teens%20When%20We%20First%20Met"
+          }
+        },
+        {
+          "artists": [
+            "Justice",
+            "Michael McDonald"
+          ],
+          "artistsRaw": "Justice, Michael McDonald",
+          "title": "Starting From Zero",
+          "chooser": null,
+          "note": null,
+          "id": "d2ddb9b1-justice-starting-from-zero",
+          "spotifyId": "171rxWDjFvjPeFjSHF4WS5",
+          "youtubeId": "-FDtTNcchiw",
+          "soundcloudUrl": null,
+          "bandcamp": null,
+          "criticScore": null,
+          "criticScores": null,
+          "searchUrls": {
+            "spotify": "https://open.spotify.com/search/Justice%20Michael%20McDonald%20Starting%20From%20Zero",
+            "youtube": "https://www.youtube.com/results?search_query=Justice%20Michael%20McDonald%20Starting%20From%20Zero",
+            "bandcamp": "https://bandcamp.com/search?q=Justice%20Michael%20McDonald%20Starting%20From%20Zero"
+          }
+        }
+      ]
+    },
     {
       "guid": "7628d855-1e0d-4225-bd1f-bcb892657e70",
       "title": "Paavli Kultuurivabriku asutaja Roman Demtšenko: meil on olnud rekordaasta, aga pangaarvel ulub tuul",

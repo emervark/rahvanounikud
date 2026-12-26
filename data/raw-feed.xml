@@ -4,7 +4,7 @@
     <atom:link href="https://api.delfi.ee/media-api-podcast-worker/v1/rss-feed/33d58660-ca9f-4b57-bb79-27629e949861.rss" rel="self" type="application/rss+xml"/>
     <title>Muusikanõunikud</title>
     <pubDate>Tue, 05 Mar 2024 09:17:28 GMT</pubDate>
-    <lastBuildDate>Fri, 18 Dec 2026 13:16:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:22:37 GMT</lastBuildDate>
     <ttl>60</ttl>
     <language>et</language>
     <copyright>All rights reserved</copyright>
@@ -22,6 +22,50 @@
       <url>https://images.delfi.ee/media-api-image-cropper/v1/da675a0b-9072-4b0b-a8d6-a67637e3d05e.jpg?r=1:1</url>
     </image>
     <itunes:category text="Society &amp; Culture"/>
+    <item>
+      <guid isPermaLink="false">d2ddb9b1-0769-4a16-a50c-7234675b42f5</guid>
+      <title>„Muusikanõunike” kahetunnine erisaade: aasta parimad lood kistakse tükkideks või kiidetakse taevasse</title>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <itunes:duration>02:10:17</itunes:duration>
+      <itunes:author>Delfi Meedia</itunes:author>
+      <itunes:summary>Aastalõpu erisaates hindavad kriitikud üksteise selle aasta lemmiklugusid Eestist ja välismaalt.
+
+„Muusikanõunike” kahetunnises aastat kokku võtvas saates mängivad podcast’i osalised Merit Maarits, Siim Nestor, Raul Saaremets ja Valner Valme oma lemmiklugusid aastast 2026.
+
+Lisaks heidetakse pilk Areeni ja ERRi kultuuriportaali aasta albumite edetabelitele, proovitakse aru saada, kas Eesti ja välismaa muusikapildis toimus olulisi muutusi, ning kõneldakse isiklikest muusikalistest seiklustest ja korda läinud hoovustest.
+
+Ühtlasi pakutakse kuulajatele jõululaua jututeemaks kultuuriline koloniseerimine.
+
+Muusikanõunike kaasa toodud lugudest sai Eesti lugudest kõige vähem punkte Siim Nestori kaasa toodud lugu, välismaistest lemmikutest kaotas aga Raul Saaremetsa valitud pala.
+
+Kelle Eesti ja välismaised lood võitsid? Eks selgub saadet kuulates.
+
+Kriitikud mängisid teineteisele hindamiseks järgmisi lugusid:
+
+Margiiela „September”
+
+Rein Fuks „Võta mind kaasa”
+
+Oumeen „Külm ja kõle siin teie vahel”
+
+SKIZO „2KÄTT”
+
+Devon Rexi ft John T Gast „Breathstep”
+
+Godsalgorithm „Link Some (Took My Ice Off)”
+
+Twisted Teens „When We First Met”
+
+Justice, Michael McDonald „Starting From Zero”
+
+„Muusikanõunikud” läheb eetrisse koostöös Muusikalinn Tallinna, Converse Eesti ja Tepsliga.
+
+Jälgi „Muusikanõunikke” Instagramis: @muusikan6unikud</itunes:summary>
+      <itunes:subtitle>Aastalõpu erisaates hindavad kriitikud üksteise...</itunes:subtitle>
+      <description>&lt;p&gt;Aastalõpu erisaates hindavad kriitikud üksteise selle aasta lemmiklugusid Eestist ja välismaalt.&lt;/p&gt;&lt;p&gt;„Muusikanõunike” kahetunnises aastat kokku võtvas saates mängivad podcast’i osalised Merit Maarits, Siim Nestor, Raul Saaremets ja Valner Valme oma lemmiklugusid aastast 2026.&lt;/p&gt;&lt;p&gt;Lisaks heidetakse pilk Areeni ja ERRi kultuuriportaali aasta albumite edetabelitele, proovitakse aru saada, kas Eesti ja välismaa muusikapildis toimus olulisi muutusi, ning kõneldakse isiklikest muusikalistest seiklustest ja korda läinud hoovustest.&lt;/p&gt;&lt;p&gt;Ühtlasi pakutakse kuulajatele jõululaua jututeemaks kultuuriline koloniseerimine.&lt;/p&gt;&lt;p&gt;Muusikanõunike kaasa toodud lugudest sai Eesti lugudest kõige vähem punkte Siim Nestori kaasa toodud lugu, välismaistest lemmikutest kaotas aga Raul Saaremetsa valitud pala.&lt;/p&gt;&lt;p&gt;Kelle Eesti ja välismaised lood võitsid? Eks selgub saadet kuulates.&lt;br /&gt;&lt;br /&gt;Kriitikud mängisid teineteisele hindamiseks järgmisi lugusid:&lt;/p&gt;&lt;p&gt;Margiiela „September”&lt;/p&gt;&lt;p&gt;Rein Fuks „Võta mind kaasa”&lt;/p&gt;&lt;p&gt;Oumeen „Külm ja kõle siin teie vahel”&lt;/p&gt;&lt;p&gt;SKIZO „2KÄTT”&lt;/p&gt;&lt;p&gt;Devon Rexi ft John T Gast „Breathstep”&lt;/p&gt;&lt;p&gt;Godsalgorithm „Link Some (Took My Ice Off)”&lt;/p&gt;&lt;p&gt;Twisted Teens „When We First Met”&lt;/p&gt;&lt;p&gt;Justice, Michael McDonald „Starting From Zero”&lt;/p&gt;&lt;p&gt;„Muusikanõunikud” läheb eetrisse koostöös Muusikalinn Tallinna, Converse Eesti ja Tepsliga.&lt;/p&gt;&lt;p&gt;Jälgi „Muusikanõunikke” Instagramis: @muusikan6unikud&lt;/p&gt;</description>
+      <enclosure url="https://api.delfi.ee/media-api-podcast-worker/v1/media/d2ddb9b1-0769-4a16-a50c-7234675b42f5/file/5aaf0b1d-59b7-42bc-b181-77560de8b55e.mp3" type="audio/mpeg" length="187617645"/>
+      <itunes:image href="https://images.delfi.ee/media-api-image-cropper/v1/da675a0b-9072-4b0b-a8d6-a67637e3d05e.jpg?r=1:1"/>
+    </item>
     <item>
       <guid isPermaLink="false">7628d855-1e0d-4225-bd1f-bcb892657e70</guid>
       <title>Paavli Kultuurivabriku asutaja Roman Demtšenko: meil on olnud rekordaasta, aga pangaarvel ulub tuul</title>

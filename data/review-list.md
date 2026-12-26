@@ -1,11 +1,11 @@
 # Ülevaatamist vajavad lood
 
-Koostatud failist `data/episodes.json` (107 saadet, 440 lugu). Kindluse lävi on 0.72; alla 0.85 loeme kahtlaseks.
+Koostatud failist `data/episodes.json` (108 saadet, 448 lugu). Kindluse lävi on 0.72; alla 0.85 loeme kahtlaseks.
 
 | Korv | Lugusid |
 |---|---|
 | Kahtlane link üleval | 7 |
-| Pakkumine olemas, link puudub | 15 |
+| Pakkumine olemas, link puudub | 18 |
 | Kumbki link puudub | 0 |
 | YouTube veel otsimata | 0 |
 
@@ -69,6 +69,9 @@ osa on täiesti mööda, osa on õige lugu vales versioonis.
 - **0,67** heleenyum — Heaven – Slowed — saade 92 · 2026-09-04
   - pakub: heleenyum — Heaven → https://www.youtube.com/watch?v=gQMFQwh_NAg
   - `190ec892-heleenyum-heaven-slowed` · [otsi](https://www.youtube.com/results?search_query=heleenyum%20Heaven%20%E2%80%93%20Slowed)
+- **0,45** Godsalgorithm — Link Some (Took My Ice Off) — saade 108 · 2026-12-25
+  - pakub: Sean Leon — LINK SOME (TOOK MY ICE OFF) → https://www.youtube.com/watch?v=9nRzOiHrTy0
+  - `d2ddb9b1-godsalgorithm-link-some-took-my-ice-off` · [otsi](https://www.youtube.com/results?search_query=Godsalgorithm%20Link%20Some%20(Took%20My%20Ice%20Off))
 - **0,45** Tyler Ballgame — Tell Me Why — saade 102 · 2026-11-13
   - pakub: Release — Tell Me Why → https://www.youtube.com/watch?v=IoOiz_03FpQ
   - `5dce2514-tyler-ballgame-tell-me-why` · [otsi](https://www.youtube.com/results?search_query=Tyler%20Ballgame%20Tell%20Me%20Why)
@@ -90,6 +93,12 @@ osa on täiesti mööda, osa on õige lugu vales versioonis.
 - **0,01** Kergo Klubi — Kergo Klubi räpp — saade 5 · 2024-04-05
   - pakub: Yung Lord — Yung Lord – ДЕВОЧКА ЛАМБО (Prod. Call Me G) → https://www.youtube.com/watch?v=OMDz9uYw96w
   - `bf14f06b-kergo-klubi-kergo-klubi-rapp` · [otsi](https://www.youtube.com/results?search_query=Kergo%20Klubi%20Kergo%20Klubi%20r%C3%A4pp)
+- **0,01** Devon Rexi ft John T Gast — Breathstep — saade 108 · 2026-12-25
+  - pakub: Kiosk Radio — Devon Rexi @ Kiosk Radio 15.02.2025 → https://www.youtube.com/watch?v=_eGPfQTsa7o
+  - `d2ddb9b1-devon-rexi-ft-john-t-gast-breathstep` · [otsi](https://www.youtube.com/results?search_query=Devon%20Rexi%20ft%20John%20T%20Gast%20Breathstep)
+- **0,00** Oumeen — Külm ja kõle siin meie vahel — saade 108 · 2026-12-25
+  - pakub: —
+  - `d2ddb9b1-oumeen-kulm-ja-kole-siin-meie-vahel` · [otsi](https://www.youtube.com/results?search_query=Oumeen%20K%C3%BClm%20ja%20k%C3%B5le%20siin%20meie%20vahel)
 - **0,00** Karjakoer — Money’n’Drugs — saade 106 · 2026-12-11
   - pakub: —
   - `b7685b41-karjakoer-money-n-drugs` · [otsi](https://www.youtube.com/results?search_query=Karjakoer%20Money%E2%80%99n%E2%80%99Drugs)

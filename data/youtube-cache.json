@@ -55,8 +55,8 @@
     "confidence": 1
   },
   "_kvoot": {
-    "date": "2026-12-18",
-    "searches": 4
+    "date": "2026-12-26",
+    "searches": 8
   },
   "c319ff35-liisi-koikson-endaga-vii": {
     "id": "GhqSzYIPV1o",
@@ -1751,5 +1751,48 @@
     "confidence": 0.183,
     "bestGuess": "YL Hooi — Stranger",
     "bestGuessId": "AdRyLZDyJMI"
+  },
+  "d2ddb9b1-margiiela-september": {
+    "id": "FWG6ErcVzvc",
+    "title": "SEPTEMBER",
+    "confidence": 1
+  },
+  "d2ddb9b1-rein-fuks-vota-mind-kaasa": {
+    "id": "F38koAgJF_w",
+    "title": "Võta mind kaasa",
+    "confidence": 1
+  },
+  "d2ddb9b1-oumeen-kulm-ja-kole-siin-meie-vahel": {
+    "id": null,
+    "confidence": 0,
+    "bestGuess": null,
+    "bestGuessId": null
+  },
+  "d2ddb9b1-skizo-2katt": {
+    "id": "hCbngD5z400",
+    "title": "2KÄTT",
+    "confidence": 1
+  },
+  "d2ddb9b1-devon-rexi-ft-john-t-gast-breathstep": {
+    "id": null,
+    "confidence": 0.006,
+    "bestGuess": "Kiosk Radio — Devon Rexi @ Kiosk Radio 15.02.2025",
+    "bestGuessId": "_eGPfQTsa7o"
+  },
+  "d2ddb9b1-godsalgorithm-link-some-took-my-ice-off": {
+    "id": null,
+    "confidence": 0.45,
+    "bestGuess": "Sean Leon — LINK SOME (TOOK MY ICE OFF)",
+    "bestGuessId": "9nRzOiHrTy0"
+  },
+  "d2ddb9b1-twisted-teens-when-we-first-met": {
+    "id": "lfYH6XuHrhQ",
+    "title": "when we first met",
+    "confidence": 1
+  },
+  "d2ddb9b1-justice-starting-from-zero": {
+    "id": "-FDtTNcchiw",
+    "title": "Starting From Zero (Tradução | Legendado)",
+    "confidence": 0.967
   }
 }

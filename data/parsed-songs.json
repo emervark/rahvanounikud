@@ -1,5 +1,89 @@
 [
   {
+    "guid": "d2ddb9b1-0769-4a16-a50c-7234675b42f5",
+    "title": "„Muusikanõunike” kahetunnine erisaade: aasta parimad lood kistakse tükkideks või kiidetakse taevasse",
+    "publishedAt": "2026-12-25T12:00:00.000Z",
+    "chooser": null,
+    "guests": [],
+    "songs": [
+      {
+        "artists": [
+          "Margiiela"
+        ],
+        "artistsRaw": "Margiiela",
+        "title": "September",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Rein Fuks"
+        ],
+        "artistsRaw": "Rein Fuks",
+        "title": "Võta mind kaasa",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Oumeen"
+        ],
+        "artistsRaw": "Oumeen",
+        "title": "Külm ja kõle siin teie vahel",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "SKIZO"
+        ],
+        "artistsRaw": "SKIZO",
+        "title": "2KÄTT",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Devon Rexi ft John T Gast"
+        ],
+        "artistsRaw": "Devon Rexi ft John T Gast",
+        "title": "Breathstep",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Godsalgorithm"
+        ],
+        "artistsRaw": "Godsalgorithm",
+        "title": "Link Some (Took My Ice Off)",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Twisted Teens"
+        ],
+        "artistsRaw": "Twisted Teens",
+        "title": "When We First Met",
+        "chooser": null,
+        "note": null
+      },
+      {
+        "artists": [
+          "Justice",
+          "Michael McDonald"
+        ],
+        "artistsRaw": "Justice, Michael McDonald",
+        "title": "Starting From Zero",
+        "chooser": null,
+        "note": null
+      }
+    ],
+    "unparsedLines": [],
+    "status": "ok"
+  },
+  {
     "guid": "7628d855-1e0d-4225-bd1f-bcb892657e70",
     "title": "Paavli Kultuurivabriku asutaja Roman Demtšenko: meil on olnud rekordaasta, aga pangaarvel ulub tuul",
     "publishedAt": "2026-12-18T11:26:21.000Z",
