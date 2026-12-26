@@ -84,6 +84,82 @@
           "note": "albumilt „Siin olema peab”"
         }
       ]
+    },
+    "d2ddb9b1-0769-4a16-a50c-7234675b42f5": {
+      "_note": "Aastalõpu erisaade, 8 lugu (4 Eesti + 4 välismaa) — automaatika blokeeris ebatavalise lugude arvu tõttu. Esitajate ja pealkirjade kirjapilt ühtlustatud varasemate saadetega (margiiela, SKIZØ „2kätt”, Oumeen „…meie vahel”). Valijaid kirjeldus ei nimeta.",
+      "songs": [
+        {
+          "artists": [
+            "margiiela"
+          ],
+          "title": "September",
+          "chooser": null
+        },
+        {
+          "artists": [
+            "Rein Fuks"
+          ],
+          "title": "Võta mind kaasa",
+          "chooser": null
+        },
+        {
+          "artists": [
+            "Oumeen"
+          ],
+          "title": "Külm ja kõle siin meie vahel",
+          "chooser": null
+        },
+        {
+          "artists": [
+            "SKIZØ"
+          ],
+          "title": "2kätt",
+          "chooser": null
+        },
+        {
+          "artists": [
+            "Devon Rexi ft John T Gast"
+          ],
+          "title": "Breathstep",
+          "chooser": null
+        },
+        {
+          "artists": [
+            "Godsalgorithm"
+          ],
+          "title": "Link Some (Took My Ice Off)",
+          "chooser": null
+        },
+        {
+          "artists": [
+            "Twisted Teens"
+          ],
+          "title": "When We First Met",
+          "chooser": null
+        },
+        {
+          "artists": [
+            "Justice",
+            "Michael McDonald"
+          ],
+          "title": "Starting From Zero",
+          "chooser": null
+        }
+      ],
+      "textFixes": [
+        [
+          "Margiiela „September”",
+          "margiiela „September”"
+        ],
+        [
+          "SKIZO „2KÄTT”",
+          "SKIZØ „2kätt”"
+        ],
+        [
+          "siin teie vahel",
+          "siin meie vahel"
+        ]
+      ]
     }
   },
   "songs": {

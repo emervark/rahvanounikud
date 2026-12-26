@@ -48,11 +48,16 @@ const fresh = now
   .filter((e) => !oldGuids.has(e.guid))
   .sort((a, b) => a.publishedAt.localeCompare(b.publishedAt));
 
+/** Saated, mille lood on käsitsi overrides.json-is antud (build-data: source='kasitsi'). */
+const manual = new Set(now.filter((e) => e.source === 'kasitsi').map((e) => e.guid));
+
 /** Põhjus, miks saadet ei tohi automaatselt avaldada, või null. */
 function problemOf(ep) {
   const status = parseStatus.get(ep.guid) ?? 'puudub';
-  // overrides.json võib parsimata saate lood käsitsi anda — siis on korras.
   if (ep.songs.length === 0) return `lugusid ei leitud (parser: ${status})`;
+  // Käsitsi sisestatud nimekirja on inimene üle vaadanud — ka erisaate 8–10 lugu
+  // on siis korras. Nii jõuab blokeeritud saade lehele järgmise käivitusega.
+  if (manual.has(ep.guid)) return null;
   if (ep.songs.length < 3 || ep.songs.length > 6) return `ebatavaline lugude arv: ${ep.songs.length}`;
   return null;
 }
